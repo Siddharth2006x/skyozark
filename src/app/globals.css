@@ -298,6 +298,11 @@ img {
   contain: paint;
 }
 
+.spatial-backdrop-image {
+  animation: spatial-backdrop-drift 28s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+
 .ios-card-hover {
   transition:
     transform 300ms ease,
@@ -402,6 +407,15 @@ img {
     opacity: 1;
     transform: translateY(0) scale(1);
     filter: blur(0);
+  }
+}
+
+@keyframes spatial-backdrop-drift {
+  from {
+    transform: scale(1.04) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.12) translate3d(0, -18px, 0);
   }
 }
 
