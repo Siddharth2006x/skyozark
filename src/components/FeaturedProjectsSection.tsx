@@ -17,12 +17,12 @@ export function FeaturedProjectsSection() {
               Selected studies
             </p>
             <h2 className="font-serif text-4xl font-normal sm:text-5xl">
-              Featured <span className="italic text-bronze">Projects</span>
+              Featured <span className="italic text-bronze">Studies</span>
             </h2>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-stone sm:text-base">
-            A glimpse into the forms, materials, and considered details that
-            shape our architectural and interior design practice.
+            Three AI-generated concept studies exploring architectural form,
+            interior atmosphere, and the relationship between space and light.
           </p>
         </div>
 

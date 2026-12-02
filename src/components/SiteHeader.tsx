@@ -25,11 +25,11 @@ import {
 const NAV_ITEMS = [
   { label: "Home", href: "/", icon: Home },
   { label: "About", href: "/about", icon: UserRound },
-  { label: "Team", href: "/team", icon: UsersRound },
+  { label: "Collaboration", href: "/team", icon: UsersRound },
   { label: "Services", href: "/services", icon: LayoutGrid },
   { label: "Projects", href: "/projects", icon: Folder },
   { label: "Process", href: "/process", icon: Settings },
-  { label: "Contacts", href: "/contact", icon: Mail },
+  { label: "Contact", href: "/contact", icon: Mail },
 ];
 
 const MENU_CLOSE_ANIMATION_MS = 320;

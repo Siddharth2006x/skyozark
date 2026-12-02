@@ -13,21 +13,21 @@ export const metadata = createPageMetadata({
   description: `Interior design studies shaped around daily routines, daylight, storage, and material choices by ${STUDIO_INFO.displayName}.`,
   path: "/interior-design",
   image: "/images/interior-living.webp",
-  imageAlt: "SkyOzark luxury interior design study",
+  imageAlt: "AI-generated concept visualisation of a residential interior",
 });
 
 const INTERIOR_PILLARS = [
   {
     eyebrow: "01 · Spatial Composition",
-    title: "Warm Minimalism & Travertine",
+    title: "Daylight and Spatial Rhythm",
     description:
       "We shape a room around the way it is used: where people settle, what they reach for, how daylight changes, and which details deserve emphasis.",
     image: "/images/interior-living.webp",
     alt: "Photorealistic AI concept visualization of a warm living room",
   },
   {
-    eyebrow: "02 · Bespoke Joinery",
-    title: "Monolith Stone & Fluted Timber",
+    eyebrow: "02 · Material Exploration",
+    title: "Storage and Material Studies",
     description:
       "Storage, preparation, and shared meals each need a place. This study explores how a clear work surface and tactile finishes can support those routines.",
     image: "/images/interior-kitchen.webp",
@@ -83,10 +83,10 @@ export default function InteriorDesignPage() {
                   </p>
                   <div className="mt-7">
                     <Link
-                      href="/contact"
+                      href="/projects"
                       className="inline-flex items-center gap-2 rounded-full bg-bronze px-6 py-3 text-xs font-semibold text-obsidian transition-colors hover:bg-ivory"
                     >
-                      <span>Plan Your Interior</span>
+                      <span>View Concept Studies</span>
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </Link>
                   </div>

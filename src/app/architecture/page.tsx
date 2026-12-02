@@ -22,7 +22,7 @@ const DISCIPLINES = [
     eyebrow: "01 · Homes",
     title: "Rooms around a garden",
     description:
-      "A home begins with its surroundings. We explore orientation, shaded edges, privacy, and the connection between shared rooms and outdoor space before refining its form.",
+      "A residential concept can consider orientation, shaded edges, privacy, and the connection between shared rooms and outdoor space before a form is developed.",
     image: "/images/modern-villa.webp",
     alt: "Photorealistic AI concept visualization of a contemporary home",
   },
@@ -31,7 +31,7 @@ const DISCIPLINES = [
     eyebrow: "02 · Shared Spaces",
     title: "Work, gathering, and pause",
     description:
-      "Work and community spaces need legible routes and places to focus. Our studies consider how arrival, daylight, gathering, and quieter work can share one plan.",
+      "Shared spaces call for legible routes and places to focus. A study can consider how arrival, daylight, gathering, and quieter work might share one plan.",
     image: "/images/studio-hero.webp",
     alt: "Photorealistic AI concept visualization of a modern workplace building",
   },
@@ -40,7 +40,7 @@ const DISCIPLINES = [
     eyebrow: "03 · Landscape & Site Studies",
     title: "Homes in their landscape",
     description:
-      "A home can feel connected to its setting through framed views, terraces, planted edges, and a gradual transition from sheltered rooms to open air.",
+      "A residential concept can explore connections to its setting through framed views, terraces, planted edges, and a gradual transition from sheltered rooms to open air.",
     image: "/images/landscape-residence.webp",
     alt: "Photorealistic AI concept visualization of a landscaped residence at sunset",
   },
@@ -97,10 +97,10 @@ export default function ArchitecturePage() {
                   </p>
                   <div className="mt-7">
                     <Link
-                      href="/contact"
+                      href="/projects"
                       className="ios-pill inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs font-medium text-ivory transition-colors hover:border-bronze/50 hover:text-bronze"
                     >
-                      <span>Discuss a Commission</span>
+                      <span>Explore Concept Studies</span>
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </Link>
                   </div>

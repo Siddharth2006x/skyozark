@@ -82,9 +82,9 @@ export default async function ProjectDetailPage({
               {project.description}
             </p>
             <p className="mt-4 text-sm leading-relaxed text-ash">
-              This is an illustrative design exploration, not a completed
-              client commission. The image is an AI-generated visualization
-              created for SkyOzark, not a photograph of a built project.
+              These visualisations represent conceptual architectural
+              explorations and do not depict verified completed projects or
+              commissioned works. Imagery is AI-generated and illustrative.
             </p>
             <Link
               href="/contact"

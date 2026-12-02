@@ -41,7 +41,7 @@ export interface StudioStage {
     description: string;
 }
 
-export interface StudioCollaborationRole {
+export interface StudioCollaborationPillar {
     number: string;
     title: string;
     description: string;
@@ -52,12 +52,9 @@ export interface StudioCollaborationRole {
 
 export const STUDIO_INFO = {
     displayName: "SkyOzark",
-    tagline: "Architecture for the pace of everyday life.",
+    tagline: "Architectural concepts, spatial design, and visual exploration.",
     description:
-        "SkyOzark is a Chennai-based architecture and interiors studio. We explore light, shade, movement, and material to shape places around the people who use them.",
-    shortLocation: "Chennai, India",
-    address:
-        "4/26, Gnanamani St, Sathyamurthy Block, Ashok Nagar, Chennai, Tamil Nadu 600083",
+        "SkyOzark is an emerging architectural design identity and portfolio for exploring space, light, and material. Its concept studies consider how thoughtful planning can support everyday life; they do not represent an established practice or completed commissions.",
 };
 
 export const SERVICE_PILLARS = [
@@ -67,7 +64,7 @@ export const SERVICE_PILLARS = [
         href: "/services/architecture",
         icon: "compass",
         description:
-            "We begin with the character of a site, then work through light, privacy, movement, and form to find a clear architectural idea.",
+            "Concept studies can examine a site's light, privacy, movement, and edges to test an architectural direction suited to its context.",
         image: "/images/modern-villa.webp",
     },
     {
@@ -76,7 +73,7 @@ export const SERVICE_PILLARS = [
         href: "/services/interior-design",
         icon: "sofa",
         description:
-            "Layouts, surfaces, and lighting are composed around daily routines, with comfort and upkeep considered alongside appearance.",
+            "Interior explorations consider how layout, daylight, surfaces, and storage could support daily routines as well as comfort and upkeep.",
         image: "/images/interior-living.webp",
     },
     {
@@ -85,7 +82,7 @@ export const SERVICE_PILLARS = [
         href: "/services/construction",
         icon: "building",
         description:
-            "Drawings, decisions, and site conversations are kept connected so the design intent is easier to interpret as work progresses.",
+            "Coordination studies consider how drawings, decisions, and project questions might stay legible across a design process; they do not imply construction management.",
         image: "/images/studio-hero.webp",
     },
     {
@@ -94,7 +91,7 @@ export const SERVICE_PILLARS = [
         href: "/services/renovation",
         icon: "hammer",
         description:
-            "We look closely at what an existing space already offers, then plan changes that make it work better without losing its character.",
+            "Existing-space studies can test ways to improve use and movement while retaining qualities that give a place its character.",
         image: "/images/interior-kitchen.webp",
     },
 ] satisfies ServicePillar[];
@@ -106,7 +103,7 @@ export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
         href: "/services/architectural-design",
         icon: "compass",
         description:
-            "Compare early massing and layout ideas to identify a direction that responds to the brief and the character of the site.",
+            "Early massing and layout studies can compare possible directions against a brief and the character of a site.",
         image: "/images/modern-villa.webp",
     },
     {
@@ -115,7 +112,7 @@ export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
         href: "/services/space-planning",
         icon: "ruler",
         description:
-            "Test room sizes, connections, storage, and circulation before committing to a detailed design.",
+            "Concept plans can test room proportions, connections, storage, and circulation before a direction is developed further.",
         image: "/images/interior-living.webp",
     },
     {
@@ -124,7 +121,7 @@ export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
         href: "/services/residential-interiors",
         icon: "sofa",
         description:
-            "Develop an interior direction around the household's routines, preferred atmosphere, and practical needs.",
+            "Interior concepts can respond to household routines, desired atmosphere, and practical needs without implying a commissioned design.",
         image: "/images/interior-living.webp",
     },
     {
@@ -133,7 +130,7 @@ export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
         href: "/services/commercial-interiors",
         icon: "building",
         description:
-            "Explore how work areas, shared rooms, and quieter corners can support the daily rhythm of a team.",
+            "Workplace studies can consider how shared rooms, focused work areas, and quieter corners relate within a plan.",
         image: "/images/studio-hero.webp",
     },
     {
@@ -142,7 +139,7 @@ export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
         href: "/services/budget-planning",
         icon: "building",
         description:
-            "Set out project priorities and identify which design choices need early cost discussion with the appointed professionals.",
+            "A design exploration can clarify priorities and identify choices that would need cost review by appropriately appointed professionals.",
         image: "/images/interior-kitchen.webp",
     },
     {
@@ -151,7 +148,7 @@ export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
         href: "/services/material-selection",
         icon: "sofa",
         description:
-            "Compare finishes for appearance, touch, maintenance, and how they relate to the other surfaces in a room.",
+            "Material studies can compare appearance, texture, maintenance, and how finishes relate across a room.",
         image: "/images/interior-kitchen.webp",
     },
     {
@@ -160,7 +157,7 @@ export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
         href: "/services/execution-coordination",
         icon: "building",
         description:
-            "Keep drawings, design decisions, and project questions aligned with the agreed role and scope.",
+            "Conceptual coordination can make design decisions and open questions easier to follow within an agreed scope.",
         image: "/images/studio-hero.webp",
     },
     {
@@ -169,7 +166,7 @@ export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
         href: "/services/client-guidance",
         icon: "sofa",
         description:
-            "Work through options together, recording the choices that shape the next stage of the design.",
+            "A future design conversation could compare options and record the choices that would guide later development.",
         image: "/images/interior-living.webp",
     },
     {
@@ -178,7 +175,7 @@ export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
         href: "/services/urban-planning",
         icon: "compass",
         description:
-            "Map the relationships between access, open space, building edges, and movement across a larger site.",
+            "Site framework studies can map how access, open space, building edges, and movement relate across a larger place.",
         image: "/images/landscape-residence.webp",
     },
     {
@@ -187,7 +184,7 @@ export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
         href: "/services/sustainable-design",
         icon: "hammer",
         description:
-            "Explore how shade, orientation, ventilation, and material choices could influence comfort in a specific project.",
+            "Concept studies can examine how shade, orientation, ventilation, and material choices might influence comfort in a specific setting.",
         image: "/images/modern-villa.webp",
     },
     {
@@ -196,7 +193,7 @@ export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
         href: "/services/consultation",
         icon: "sofa",
         description:
-            "Use an introductory conversation to outline the place, the questions you are considering, and possible next steps.",
+            "An introductory conversation could outline a place, the questions behind an idea, and possible next steps; availability and scope are not established.",
         image: "/images/interior-kitchen.webp",
     },
 ];
@@ -210,29 +207,29 @@ export const STUDIO_PROJECTS: StudioProject[] = [
     {
         slug: "architecture-in-the-landscape",
         title: "Courtyard Light Study",
-        category: "Residential concept · AI visualization",
+        category: "Architectural concept study · AI-generated visualisation",
         image: "/images/modern-villa.webp",
-        alt: "Photorealistic AI concept visualization of a contemporary villa",
+        alt: "AI-generated concept visualisation of a courtyard home with planted edges",
         description:
-            "An unbuilt home study that uses a planted court and deep roof edges to soften daylight and create a sheltered transition between indoors and out.",
+            "A courtyard is treated as an organising space, bringing daylight into adjoining rooms and setting up a gradual transition from sheltered interior to garden.",
     },
     {
         slug: "a-study-in-warmth",
         title: "Quiet Morning",
-        category: "Interior concept · AI visualization",
+        category: "Interior concept study · AI-generated visualisation",
         image: "/images/interior-kitchen.webp",
-        alt: "Photorealistic AI concept visualization of a warm kitchen",
+        alt: "AI-generated concept visualisation of a calm kitchen interior",
         description:
-            "A domestic interior exploration pairing a calm work surface with warm timber tones, open daylight, and room for everyday rituals.",
+            "A domestic interior study considers a clear work surface, changing daylight, the visual character of surfaces, and a threshold between daily life indoors and out.",
     },
     {
         slug: "modern-workspaces",
         title: "Open Frame",
-        category: "Workplace concept · AI visualization",
+        category: "Architectural concept study · AI-generated visualisation",
         image: "/images/studio-hero.webp",
-        alt: "Photorealistic AI concept visualization of a modern workplace building",
+        alt: "AI-generated concept visualisation of an open modern building",
         description:
-            "A speculative shared-work setting organized around a clear central route, filtered light, and places to pause between tasks.",
+            "An exploration of framed openings and spatial continuity, considering how structure, sightlines, and landscape might shape movement and pause.",
     },
 ];
 
@@ -240,17 +237,17 @@ export const STUDIO_PILLARS: StudioPillar[] = [
     {
         value: "01",
         label: "Start with the site",
-        detail: "Read its light, edges, and everyday context",
+        detail:         "Notice light, boundaries, and context",
     },
     {
         value: "02",
         label: "Make room to live",
-        detail: "Let real routines guide the plan",
+        detail:         "Consider how routines shape a plan",
     },
     {
         value: "03",
         label: "Choose with care",
-        detail: "Keep materials useful and considered",
+        detail:         "Weigh material, use, and upkeep",
     },
 ];
 
@@ -259,19 +256,19 @@ export const STUDIO_PRINCIPLES: StudioPrinciple[] = [
         eyebrow: "01 / PLACE",
         title: "Begin with what is there",
         description:
-            "Before adding form, we look at the sun, the street, existing trees, neighboring edges, and the qualities worth carrying forward.",
+            "Concept work begins by observing sun, street, existing trees, neighbouring edges, and the qualities a design might retain.",
     },
     {
         eyebrow: "02 / USE",
         title: "Let the day shape the plan",
         description:
-            "A good layout makes ordinary moments easier. We consider how people arrive, gather, rest, work, store, and move through a space.",
+            "A useful plan accounts for arrival, gathering, rest, work, storage, and the routes between them.",
     },
     {
         eyebrow: "03 / MATERIAL",
         title: "Build a quieter palette",
         description:
-            "A focused set of materials can bring warmth and coherence. We weigh texture and tone alongside durability, maintenance, and cost.",
+            "Material studies weigh texture and tone alongside durability, maintenance, and cost, without treating concept imagery as a specification.",
     },
 ];
 
@@ -280,37 +277,37 @@ export const STUDIO_PROCESS: StudioStage[] = [
         number: "01",
         title: "Listen",
         description:
-            "We map your goals, routines, priorities, and open questions before settling on a direction.",
+            "Clarify the brief, routines, priorities, and unanswered questions before comparing possible directions.",
     },
     {
         number: "02",
         title: "Read the place",
         description:
-            "We document the site's dimensions and conditions, including daylight, access, boundaries, and existing structure.",
+            "Review available site information, including dimensions, daylight, access, boundaries, and existing structure; verify conditions before design decisions.",
     },
     {
         number: "03",
         title: "Explore",
         description:
-            "We test a small number of spatial ideas and explain the trade-offs behind each one.",
+            "Compare a small set of spatial ideas and make the trade-offs behind each direction clear.",
     },
     {
         number: "04",
         title: "Develop",
         description:
-            "The chosen idea becomes a coordinated set of plans, material choices, and details for the agreed scope.",
+            "Develop a selected concept into a more resolved spatial proposal, with the level of detail defined by an agreed future scope.",
     },
     {
         number: "05",
         title: "Coordinate",
         description:
-            "We keep decisions and design information legible as the project moves into its next stage.",
+            "Keep decisions and design information legible as a proposal is reviewed or passed to appropriately appointed professionals.",
     },
     {
         number: "06",
         title: "Review",
         description:
-            "We check the work against the brief, resolve remaining questions, and document the agreed close-out.",
+            "Review a proposal against the brief, note open questions, and identify what further expertise or development would be needed.",
     },
 ];
 
@@ -319,69 +316,97 @@ export const STUDIO_METHOD: StudioPrinciple[] = [
         eyebrow: "01 / CLIMATE",
         title: "Follow the daylight",
         description:
-            "Track where direct sun falls and use openings, shade, and room placement to make light more comfortable through the day.",
+            "Study where direct sun falls and how openings, shade, and room placement could shape daylight through the day.",
     },
     {
         eyebrow: "02 / MOVEMENT",
         title: "Keep routes intuitive",
         description:
-            "Give entrances, shared rooms, and quieter corners a natural order so moving through the space feels effortless.",
+            "Consider how entrances, shared rooms, and quieter corners connect to make routes through a space easy to read.",
     },
     {
         eyebrow: "03 / COMFORT",
         title: "Design for the senses",
         description:
-            "Bring together touch, acoustics, temperature, and visual calm rather than relying on appearance alone.",
+            "Explore touch, acoustics, temperature, and visual calm alongside appearance.",
     },
     {
         eyebrow: "04 / DELIVERY",
         title: "Make decisions legible",
         description:
-            "Use clear drawings and timely conversations to help everyone understand what has been decided and what remains open.",
+            "Use legible drawings and recorded decisions to distinguish what is resolved from what still needs coordination.",
     },
 ];
 
-export const STUDIO_COLLABORATION_ROLES: StudioCollaborationRole[] = [
+export const STUDIO_COLLABORATION_PILLARS: StudioCollaborationPillar[] = [
     {
         number: "01",
-        title: "Design direction",
+        title: "Design Philosophy",
         description:
-            "Shapes the brief into an architectural or interior concept that can be discussed, tested, and refined.",
+            "A design point of view gives spatial composition, everyday function, and context equal weight.",
         responsibilities: [
-            "Clarify the goals and boundaries of the brief",
-            "Explore layouts, massing, and material direction",
-            "Explain design options and their practical effects",
+            "Consider how a place is approached and used",
+            "Explore light, proportion, and material relationships",
+            "Balance visual character with practical needs",
         ],
         approach:
-            "Make each proposal understandable before asking for a decision.",
-        focus: "A distinct idea grounded in the brief and the place.",
+            "Treat each proposal as a question to examine, not a proven solution.",
+        focus: "A coherent idea grounded in place and use.",
     },
     {
         number: "02",
-        title: "Project coordination",
+        title: "Architectural Collaboration",
         description:
-            "Keeps communication, documentation, and next steps aligned with the agreed project scope.",
+            "Architecture depends on dialogue between the brief, the site, and the relevant disciplines.",
         responsibilities: [
-            "Record decisions and outstanding questions",
-            "Coordinate drawings and information between contributors",
-            "Keep the work sequence visible to the client",
+            "Identify where specialist input may be needed",
+            "Make assumptions and open questions visible",
+            "Respect the agreed role of each contributor",
         ],
         approach:
-            "Use clear updates to reduce uncertainty as work develops.",
-        focus: "Continuity between conversations and project information.",
+            "Keep design conversations clear without implying a permanent in-house team.",
+        focus: "Useful exchange across relevant disciplines.",
     },
     {
         number: "03",
-        title: "Site collaborators",
+        title: "Design Development",
         description:
-            "Craftspeople and technical partners bring specialist knowledge to the parts of a project they undertake.",
+            "A concept can progress through considered alternatives toward a more resolved spatial proposal.",
         responsibilities: [
-            "Share trade-specific input when it is needed",
-            "Review site conditions against project information",
-            "Raise practical questions before work proceeds",
+            "Test layouts, thresholds, and circulation",
+            "Refine the relationship of rooms and openings",
+            "Record design choices and remaining questions",
         ],
         approach:
-            "Respect the experience of the people who make and maintain a space.",
-        focus: "Thoughtful collaboration within each project's scope.",
+            "Let the brief and verified project information guide each iteration.",
+        focus: "Clarity from an initial idea to a developed proposal.",
+    },
+    {
+        number: "04",
+        title: "Technical Coordination",
+        description:
+            "Technical questions belong with suitably qualified professionals appointed to the relevant project scope.",
+        responsibilities: [
+            "Identify interfaces that need technical review",
+            "Keep design intent legible in project information",
+            "Avoid presenting concept drawings as construction documents",
+        ],
+        approach:
+            "Treat coordination as a requirement to plan for, not an in-house credential.",
+        focus: "Clear boundaries between design exploration and technical approval.",
+    },
+    {
+        number: "05",
+        title: "Project Consultation",
+        description:
+            "An initial conversation may help define a design question and whether a future scope is appropriate.",
+        responsibilities: [
+            "Outline the place and the idea under consideration",
+            "Discuss priorities and information still needed",
+            "Set expectations before any work is agreed",
+        ],
+        approach:
+            "Describe consultation as a possible future capability, not an established service.",
+        focus: "A clear starting point without promising project availability.",
     },
 ];

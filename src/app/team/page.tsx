@@ -3,29 +3,29 @@ import { ArrowRight, Check } from "lucide-react";
 
 import { StudioPageFrame } from "@/components/StudioPageFrame";
 import { createPageMetadata } from "@/lib/seo";
-import { STUDIO_COLLABORATION_ROLES } from "@/lib/studio-data";
+import { STUDIO_COLLABORATION_PILLARS } from "@/lib/studio-data";
 
 export const metadata = createPageMetadata({
-  title: "Team",
+  title: "Collaboration",
   description:
-    "Learn how design, project coordination, and specialist collaborators can contribute to a SkyOzark project.",
+    "Explore five principles for a future collaborative design process, without implying a permanent team or confirmed professional services.",
   path: "/team",
 });
 
-export default function TeamPage() {
+export default function CollaborationPage() {
   return (
     <StudioPageFrame
-      eyebrow="Working Together"
+      eyebrow="Collaboration"
       title={
         <>
-          A clear brief,{" "}
-          <span className="italic text-bronze">shared with care.</span>
+          Five ideas for{" "}
+          <span className="italic text-bronze">working thoughtfully.</span>
         </>
       }
-      description="The people involved depend on each project's needs. These descriptions explain the functions that may contribute, rather than naming a fixed staff roster."
+      description="SkyOzark does not present a permanent staff roster. These pillars outline a proposed approach to design exploration and collaboration; they do not claim in-house technical or delivery capabilities."
     >
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
-        {STUDIO_COLLABORATION_ROLES.map((role, index) => (
+        {STUDIO_COLLABORATION_PILLARS.map((role, index) => (
           <article
             key={role.number}
             className="ios-glass ios-card-hover rounded-[28px] p-6 sm:p-8"
@@ -83,15 +83,15 @@ export default function TeamPage() {
       <div className="ios-glass-strong mt-8 flex flex-col gap-5 rounded-[26px] p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
         <div>
           <p className="text-[9px] font-semibold uppercase tracking-[0.26em] text-bronze">
-            Project contributors
+            If a project develops
           </p>
           <p className="mt-2 font-serif text-2xl">
-            The right mix depends on the work.
+            Contributors follow the scope.
           </p>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-stone">
-            Names and responsibilities are confirmed with each project brief.
-            Individual profiles will be added only when they are ready to be
-            shared.
+            Any future project would require its scope and contributors to be
+            agreed first. Technical design, approvals, and construction work
+            must be undertaken by appropriately qualified professionals.
           </p>
         </div>
         <Link

@@ -24,8 +24,8 @@ export async function generateMetadata({
 
   if (!service) {
     return createPageMetadata({
-      title: "Service",
-      description: "SkyOzark architecture, interiors, and construction services.",
+      title: "Design Interest",
+      description: "SkyOzark architectural and interior concept explorations.",
       path: `/services/${slug}`,
     });
   }
@@ -51,11 +51,11 @@ export default async function ServiceDetailPage({
 
   return (
     <StudioPageFrame
-      eyebrow="SkyOzark Services"
+      eyebrow="Design Interest"
       title={
         <>
           {service.title}{" "}
-          <span className="italic text-bronze">with intention.</span>
+          <span className="italic text-bronze">as a concept study.</span>
         </>
       }
       description={service.description}
@@ -74,21 +74,21 @@ export default async function ServiceDetailPage({
         </div>
         <div className="ios-glass-strong rounded-[30px] p-6 sm:p-9">
           <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-bronze">
-            A considered approach
+            An open design question
           </p>
           <h2 className="mt-4 font-serif text-3xl font-normal">
-            From first thoughts to the finer details.
+            What could this idea become?
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-stone sm:text-base">
-            We bring your brief, the character of the place, and the practical
-            needs of everyday life into the same conversation. Each decision is
-            made to feel connected, purposeful, and clear.
+            This page describes an area of design interest, not a confirmed
+            service offer. Any future scope, professional roles, and technical
+            requirements would need to be agreed before work begins.
           </p>
           <Link
             href="/contact"
             className="group mt-7 inline-flex items-center gap-2 rounded-full bg-bronze px-5 py-3 text-xs font-semibold text-obsidian transition-colors hover:bg-ivory"
           >
-            Discuss this service
+            Share an idea
             <ArrowRight
               className="h-4 w-4 transition-transform group-hover:translate-x-1"
               aria-hidden="true"

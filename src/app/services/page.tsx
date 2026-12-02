@@ -12,12 +12,12 @@ import {
 import { StudioPageFrame } from "@/components/StudioPageFrame";
 import { createPageMetadata } from "@/lib/seo";
 import { assetPath } from "@/lib/asset-path";
-import { ALL_SERVICES, STUDIO_INFO } from "@/lib/studio-data";
+import { ALL_SERVICES } from "@/lib/studio-data";
 
 export const metadata = createPageMetadata({
-  title: "Services",
+  title: "Design Interests",
   description:
-    "Architecture, interiors, construction, and renovation services by SkyOzark.",
+    "Explore SkyOzark's architectural and interior design interests through concept studies; these are not confirmed commercial services.",
   path: "/services",
 });
 
@@ -32,14 +32,14 @@ const SERVICE_ICONS = {
 export default function ServicesPage() {
   return (
     <StudioPageFrame
-      eyebrow="What We Do"
+      eyebrow="Areas of Exploration"
       title={
         <>
-          A complete design{" "}
-          <span className="italic text-bronze">journey.</span>
+          Questions of space,{" "}
+          <span className="italic text-bronze">use, and form.</span>
         </>
       }
-      description={`From the first architectural idea to the details that make a space feel like home, our services bring each stage together in one considered practice based in ${STUDIO_INFO.shortLocation}.`}
+      description="These areas describe SkyOzark's design interests and portfolio demonstrations, not a confirmed list of commercially available services."
     >
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {ALL_SERVICES.map((service, index) => {
@@ -76,7 +76,7 @@ export default function ServicesPage() {
                     {service.description}
                   </p>
                   <span className="mt-5 inline-flex items-center gap-2 text-xs font-medium text-ivory">
-                    Explore service
+                    Explore area
                     <ArrowUpRight
                       className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                       aria-hidden="true"
@@ -88,6 +88,11 @@ export default function ServicesPage() {
           );
         })}
       </div>
+      <p className="ios-glass mt-8 rounded-[20px] px-5 py-4 text-sm leading-relaxed text-stone">
+        Any future project would require its availability, scope, and roles to
+        be agreed in advance. Technical design, approvals, and regulated work
+        must be undertaken by appropriately qualified professionals.
+      </p>
     </StudioPageFrame>
   );
 }

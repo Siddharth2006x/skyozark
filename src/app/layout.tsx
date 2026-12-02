@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     template: "%s | SkyOzark",
   },
   description:
-    "Architecture, interiors, and construction shaped around thoughtful everyday living.",
+    "SkyOzark is an emerging architectural design identity exploring spatial concepts, interiors, light, and material.",
 };
 
 export default function RootLayout({

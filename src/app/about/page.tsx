@@ -21,11 +21,11 @@ export const metadata = createPageMetadata({
 export default function AboutPage() {
   return (
     <StudioPageFrame
-      eyebrow="The Practice"
+      eyebrow="The Idea"
       title={
         <>
-          Spaces with a sense{" "}
-          <span className="italic text-bronze">of belonging.</span>
+          An emerging{" "}
+          <span className="italic text-bronze">design identity.</span>
         </>
       }
       description={STUDIO_INFO.description}
@@ -44,22 +44,23 @@ export default function AboutPage() {
         </div>
         <div className="ios-glass-strong rounded-[30px] p-6 sm:p-9">
           <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-bronze">
-            Design · Craft · Care
+            Space · Light · Material
           </p>
           <h2 className="mt-4 font-serif text-3xl font-normal sm:text-4xl">
-            One considered practice.
+            A portfolio for spatial ideas.
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-stone sm:text-base">
-            Based in {STUDIO_INFO.shortLocation}, SkyOzark works across
-            architecture and interiors. We turn observations about a place and
-            its daily use into practical design questions, then develop those
-            questions into a clear spatial direction.
+            SkyOzark is a developing architectural identity and a home for
+            concept-led exploration. Its portfolio considers how spatial
+            organisation, everyday use, and visual character can inform one
+            another. It is not a claim of an established firm, completed
+            commissions, or verified professional credentials.
           </p>
           <Link
             href="/services"
             className="group mt-7 inline-flex items-center gap-2 rounded-full bg-bronze px-5 py-3 text-xs font-semibold text-obsidian transition-colors hover:bg-ivory"
           >
-            Explore our services
+            Explore concept studies
             <ArrowRight
               className="h-4 w-4 transition-transform group-hover:translate-x-1"
               aria-hidden="true"

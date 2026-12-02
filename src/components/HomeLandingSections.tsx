@@ -16,7 +16,7 @@ import { Reveal } from "@/components/Reveal";
 import { assetPath } from "@/lib/asset-path";
 import {
   ALL_SERVICES,
-  STUDIO_COLLABORATION_ROLES,
+  STUDIO_COLLABORATION_PILLARS,
   STUDIO_INFO,
   STUDIO_PRINCIPLES,
   STUDIO_PROCESS,
@@ -64,15 +64,16 @@ export function HomeLandingSections() {
                 {STUDIO_INFO.description}
               </p>
               <p className="mt-4 text-sm leading-relaxed text-stone sm:text-base">
-                We work from specific questions: where does the afternoon sun
-        fall, what needs to be close at hand, and how should one room lead into
-        another? The answers give each project its own direction.
+                Each study begins with questions: where might afternoon sun
+                fall, what needs to be close at hand, and how could one room
+                lead into another? The answers suggest a direction rather than
+                a fixed formula.
               </p>
               <Link
                 href="/about"
                 className="group mt-6 inline-flex items-center gap-2 rounded-full bg-bronze px-5 py-3 text-xs font-semibold text-obsidian transition-colors hover:bg-ivory"
               >
-                About the studio
+                About SkyOzark
                 <ArrowRight
                   className="h-4 w-4 transition-transform group-hover:translate-x-1"
                   aria-hidden="true"
@@ -109,15 +110,16 @@ export function HomeLandingSections() {
           <Reveal>
             <div className="max-w-3xl">
               <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-bronze">
-                Our Expertise
+                Areas of Exploration
               </p>
               <h2 className="mt-3 font-serif text-4xl font-normal sm:text-5xl">
-                Thoughtful work,{" "}
-                <span className="italic text-bronze">from first sketch.</span>
+                Spatial ideas,{" "}
+                <span className="italic text-bronze">considered carefully.</span>
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-stone sm:text-base">
-                Explore the ways SkyOzark can help shape a home, interior, or
-                existing space.
+                These portfolio demonstrations explore architectural and
+                interior questions; they are not a confirmed list of available
+                professional services.
               </p>
             </div>
           </Reveal>
@@ -153,7 +155,7 @@ export function HomeLandingSections() {
                           {service.description}
                         </p>
                         <span className="mt-4 inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-ivory">
-                          Explore service
+                          View exploration
                           <ArrowUpRight
                             className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                             aria-hidden="true"
@@ -173,9 +175,9 @@ export function HomeLandingSections() {
                 A clear starting point
               </p>
               <p className="mt-2 max-w-2xl text-sm leading-relaxed text-stone">
-                Every commission has its own scope. We begin by talking through
-                the place, your priorities, and what kind of support would be
-                useful.
+                A future design conversation could begin with the place, your
+                priorities, and the questions a concept might address. Any
+                service scope would need to be agreed separately.
               </p>
             </div>
             <Link
@@ -195,23 +197,23 @@ export function HomeLandingSections() {
       <FeaturedProjectsSection />
 
       <section
-        id="client-stories"
+        id="portfolio-context"
         className="border-y hairline-border bg-charcoal/40 px-5 py-20 text-ivory sm:px-8 lg:py-24"
       >
         <div className="mx-auto max-w-5xl">
           <Reveal>
             <div className="ios-glass-strong rounded-[30px] p-7 sm:p-10">
               <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-bronze">
-                Client Stories
+                Portfolio Context
               </p>
               <h2 className="mt-3 font-serif text-3xl font-normal sm:text-4xl">
-                Good work deserves{" "}
-                <span className="italic text-bronze">honest context.</span>
+                Concepts,{" "}
+                <span className="italic text-bronze">not commissions.</span>
               </h2>
               <p className="mt-4 max-w-3xl text-sm leading-relaxed text-stone sm:text-base">
-                There are no client testimonials published here at present.
-                When a client chooses to share their experience, we will only
-                feature it with their permission and in their own words.
+                The portfolio contains three design explorations presented
+                through AI-generated visualisations. They do not depict
+                verified completed projects or commissioned works.
               </p>
             </div>
           </Reveal>
@@ -230,21 +232,21 @@ export function HomeLandingSections() {
                   How We Collaborate
                 </p>
                 <h2 className="mt-3 font-serif text-4xl font-normal sm:text-5xl">
-                  Different skills,{" "}
-                  <span className="italic text-bronze">one clear brief.</span>
+                  A considered approach,{" "}
+                  <span className="italic text-bronze">built on dialogue.</span>
                 </h2>
               </div>
               <Link
                 href="/team"
                 className="ios-pill inline-flex items-center gap-2 self-start rounded-full px-5 py-3 text-xs font-medium text-ivory transition-colors hover:border-bronze/50 hover:text-bronze sm:self-auto"
               >
-                How we work together
+                Collaboration principles
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
           </Reveal>
           <div className="mt-7 grid gap-3 md:grid-cols-3">
-            {STUDIO_COLLABORATION_ROLES.map((role, index) => (
+            {STUDIO_COLLABORATION_PILLARS.slice(0, 3).map((role, index) => (
               <Reveal key={role.number} delay={index * 0.045}>
                 <article className="ios-glass ios-card-hover h-full rounded-[22px] p-5">
                   <p className="font-serif text-2xl text-bronze">
@@ -261,8 +263,8 @@ export function HomeLandingSections() {
             ))}
           </div>
           <p className="mt-4 text-[10px] leading-relaxed text-stone/80">
-            These are project functions, not named staff profiles. Contributors
-            are confirmed to suit each project&apos;s agreed scope.
+            These are proposed design principles, not staff profiles or claims
+            of a permanent in-house team.
           </p>
         </div>
       </section>
@@ -275,15 +277,16 @@ export function HomeLandingSections() {
           <Reveal>
             <div className="max-w-3xl">
               <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-bronze">
-                Our Process
+                Proposed Process
               </p>
               <h2 className="mt-3 font-serif text-4xl font-normal sm:text-5xl">
                 From first questions{" "}
                 <span className="italic text-bronze">to clear next steps.</span>
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-stone">
-                The sequence adapts to the scope. At each stage, we make the
-                next decision visible before moving on.
+                This proposed workflow can be adapted to a future project
+                scope. It describes an approach to design exploration, not a
+                record of completed commissions.
               </p>
             </div>
           </Reveal>
@@ -316,7 +319,7 @@ export function HomeLandingSections() {
               href="/contact"
               className="ios-pill inline-flex items-center gap-2 rounded-full px-5 py-3 text-xs font-medium text-ivory transition-colors hover:border-bronze/50 hover:text-bronze"
             >
-              Meet the studio
+              Contact SkyOzark
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
@@ -330,15 +333,15 @@ export function HomeLandingSections() {
         <div className="pointer-events-none absolute left-1/2 top-1/2 h-80 w-[44rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-bronze/10 blur-[140px]" />
         <div className="ios-glass-strong relative mx-auto max-w-5xl rounded-[32px] px-6 py-12 text-center sm:px-12 sm:py-16">
           <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-bronze">
-            Start a Conversation
+            A Design Conversation
           </p>
           <h2 className="mt-4 font-serif text-4xl font-normal leading-tight sm:text-6xl">
             Tell us about{" "}
             <span className="italic text-bronze">your place.</span>
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-stone sm:text-base">
-            Share what you are considering, what matters most, and where you
-            would like a project to go next.
+            Share an architectural idea, the place it concerns, and the
+            questions you would like a concept study to explore.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link

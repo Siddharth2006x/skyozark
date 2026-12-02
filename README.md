@@ -21,7 +21,7 @@ The static website is generated in `out/`. The `node_modules/`, `.next/`, and `o
 
 ## Website content and artwork
 
-The photorealistic architectural and interior images in `public/images/` are AI-generated concept visualizations, optimized as WebP. Portfolio entries are clearly identified as concepts and do not claim to document completed client commissions. Team information describes project functions rather than naming unverified staff, and no client testimonials are published without permission.
+SkyOzark is presented as an emerging architectural design identity and concept portfolio, not an established practice. The three portfolio entries use AI-generated visualisations and do not depict verified completed projects or commissioned works. Collaboration content outlines design principles without inventing team members, credentials, or client testimonials. The site publishes `skyozark@gmail.com` as its sole contact channel and does not claim a business address or telephone number.
 
 ## Deploy to GitHub Pages
 

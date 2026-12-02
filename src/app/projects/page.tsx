@@ -10,7 +10,7 @@ import { STUDIO_PROJECTS } from "@/lib/studio-data";
 export const metadata = createPageMetadata({
   title: "Projects",
   description:
-    "Explore photorealistic AI concept visualizations for architecture and interiors by SkyOzark.",
+    "Explore three AI-generated architectural and interior concept visualisations from SkyOzark.",
   path: "/projects",
   image: "/images/modern-villa.webp",
 });
@@ -18,14 +18,14 @@ export const metadata = createPageMetadata({
 export default function ProjectsPage() {
   return (
     <StudioPageFrame
-      eyebrow="Concept Studies"
+      eyebrow="Concept Portfolio"
       title={
         <>
-          Made for life,{" "}
-          <span className="italic text-bronze">in every detail.</span>
+          Ideas in{" "}
+          <span className="italic text-bronze">spatial form.</span>
         </>
       }
-      description="Photorealistic AI concept visualizations exploring how light, movement, and material can give different spaces their character."
+      description="Three AI-generated visualisations present conceptual explorations of courtyard planning, residential atmosphere, and architectural openness."
     >
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {STUDIO_PROJECTS.map((project, index) => (
@@ -69,9 +69,8 @@ export default function ProjectsPage() {
         ))}
       </div>
       <p className="ios-glass mt-8 rounded-[20px] px-5 py-4 text-sm leading-relaxed text-stone">
-        These are illustrative design explorations, not records of completed
-        client commissions. The images are AI-generated visualizations, not
-        photographs of completed projects.
+        These visualisations represent conceptual architectural explorations
+        and do not depict verified completed projects or commissioned works.
       </p>
     </StudioPageFrame>
   );

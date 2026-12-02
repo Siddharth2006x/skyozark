@@ -62,12 +62,12 @@ export default function HomePage() {
               Architecture <span aria-hidden="true">·</span> Interiors
             </p>
             <h1 className="mt-4 max-w-[580px] font-serif text-4xl font-normal leading-[1.03] text-ivory sm:text-6xl lg:text-[3.75rem]">
-              Architecture for{" "}
+              Architectural ideas for{" "}
               <span className="italic text-bronze">everyday life.</span>
             </h1>
             <p className="mt-5 max-w-[440px] text-sm leading-relaxed text-stone sm:text-base">
-              Places shaped by daylight, daily rituals, and the character of
-              where we build.
+              A concept portfolio exploring daylight, daily rituals, and the
+              character of place.
             </p>
             <div className="mt-5 flex flex-wrap items-center gap-3 sm:gap-4">
               <MagneticButton>
@@ -75,7 +75,7 @@ export default function HomePage() {
                   href="/projects"
                   className="group inline-flex items-center gap-2.5 rounded-full bg-bronze px-5 py-3 text-xs font-semibold tracking-wide text-obsidian shadow-[0_14px_36px_-8px_rgba(214,180,122,0.55)] transition-all duration-300 hover:bg-ivory active:scale-[0.98] sm:px-6 sm:py-3.5"
                 >
-                  <span>Explore Projects</span>
+                  <span>Explore Concept Studies</span>
                   <ArrowRight
                     className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5"
                     aria-hidden="true"
@@ -89,7 +89,7 @@ export default function HomePage() {
                 <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-bronze/20 text-bronze transition-colors group-hover:bg-bronze group-hover:text-obsidian">
                   <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
                 </span>
-                <span>Our Studio Story</span>
+                <span>About SkyOzark</span>
               </Link>
             </div>
           </Reveal>
@@ -121,7 +121,7 @@ export default function HomePage() {
         <Reveal delay={0.18}>
           <div className="ios-glass-strong rounded-[24px] p-3 sm:px-5 sm:py-2.5">
             <p className="mb-1.5 text-[9px] font-semibold uppercase tracking-[0.26em] text-bronze">
-              Our Expertise
+              Design Interests
             </p>
             <div className="grid grid-cols-2 gap-1 sm:grid-cols-4 sm:gap-0">
               {SERVICE_PILLARS.map((service, index) => {

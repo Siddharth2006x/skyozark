@@ -1,14 +1,13 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { STUDIO_INFO } from "@/lib/studio-data";
 
 const FOOTER_LINKS = [
   { label: "About", href: "/about" },
-  { label: "Team", href: "/team" },
+  { label: "Collaboration", href: "/team" },
   { label: "Services", href: "/services" },
   { label: "Projects", href: "/projects" },
   { label: "Process", href: "/process" },
-  { label: "Contacts", href: "/contact" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export function SiteFooter() {
@@ -20,8 +19,8 @@ export function SiteFooter() {
             SkyOzark
           </Link>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-stone">
-            Architecture, interiors, and construction shaped around thoughtful
-            everyday living.
+            An emerging portfolio of architectural concepts, spatial design,
+            and visual exploration.
           </p>
         </div>
 
@@ -45,7 +44,7 @@ export function SiteFooter() {
 
         <div>
           <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-bronze">
-            Start a conversation
+            Email
           </p>
           <a
             href="mailto:skyozark@gmail.com"
@@ -54,15 +53,6 @@ export function SiteFooter() {
             skyozark@gmail.com
             <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
           </a>
-          <a
-            href="tel:+919791540113"
-            className="mt-2 block text-sm text-stone transition-colors hover:text-ivory"
-          >
-            +91 97915 40113
-          </a>
-          <p className="mt-2 max-w-xs text-sm leading-relaxed text-stone">
-            {STUDIO_INFO.address}
-          </p>
         </div>
       </div>
 

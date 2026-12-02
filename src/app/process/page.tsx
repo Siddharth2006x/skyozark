@@ -6,23 +6,23 @@ import { createPageMetadata } from "@/lib/seo";
 import { STUDIO_METHOD, STUDIO_PROCESS } from "@/lib/studio-data";
 
 export const metadata = createPageMetadata({
-  title: "Process",
+  title: "Proposed Process",
   description:
-    "Discover the six considered stages behind a SkyOzark architecture or interior project.",
+    "A proposed six-stage framework for exploring an architectural or interior design concept.",
   path: "/process",
 });
 
 export default function ProcessPage() {
   return (
     <StudioPageFrame
-      eyebrow="A Thoughtful Journey"
+      eyebrow="Proposed Design Workflow"
       title={
         <>
-          From brief{" "}
-          <span className="italic text-bronze">to built.</span>
+          From first questions{" "}
+          <span className="italic text-bronze">to spatial direction.</span>
         </>
       }
-      description="A clear, collaborative process brings each project from an early conversation to a considered handover."
+      description="These six stages outline a possible methodology for moving from a brief toward a considered design proposal. They describe an approach for future work, not a record of completed commissions."
     >
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {STUDIO_PROCESS.map((stage, index) => (
@@ -51,8 +51,8 @@ export default function ProcessPage() {
             <span className="italic text-bronze">the work.</span>
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-stone sm:text-base">
-            These considerations shape how we discuss climate, movement,
-            comfort, and coordination alongside the project&apos;s main stages.
+            These considerations frame how a concept might address climate,
+            movement, comfort, and coordination alongside the main stages.
           </p>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -78,15 +78,15 @@ export default function ProcessPage() {
       <div className="ios-glass-strong mt-8 flex flex-col gap-5 rounded-[26px] p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
         <div>
           <p className="text-[9px] font-semibold uppercase tracking-[0.26em] text-bronze">
-            Ready when you are
+            An idea to explore
           </p>
-          <p className="mt-2 font-serif text-2xl">Let&apos;s begin with a conversation.</p>
+          <p className="mt-2 font-serif text-2xl">Start by outlining the question.</p>
         </div>
         <Link
           href="/contact"
           className="group inline-flex items-center gap-2 self-start rounded-full bg-bronze px-5 py-3 text-xs font-semibold text-obsidian transition-colors hover:bg-ivory sm:self-auto"
         >
-          Talk to the studio
+          Contact SkyOzark
           <ArrowRight
             className="h-4 w-4 transition-transform group-hover:translate-x-1"
             aria-hidden="true"

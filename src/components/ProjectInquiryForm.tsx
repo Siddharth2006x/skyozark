@@ -74,7 +74,7 @@ export function ProjectInquiryForm() {
           type="tel"
           name="phone"
           autoComplete="tel"
-          placeholder="+91 98765 43210"
+          placeholder="Your phone number"
           required
         />
       </label>
@@ -104,7 +104,7 @@ export function ProjectInquiryForm() {
           type="submit"
           className="group inline-flex shrink-0 items-center gap-2.5 rounded-full bg-bronze px-6 py-3.5 text-xs font-semibold tracking-wide text-obsidian shadow-[0_12px_30px_-8px_rgba(214,185,140,0.42)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-ivory"
         >
-          Send message
+          Prepare email
           <ArrowRight
             className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
             aria-hidden="true"
