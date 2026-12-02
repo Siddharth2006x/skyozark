@@ -61,6 +61,9 @@ export const STUDIO_INFO = {
         "SkyOzark is an architecture, interior design, and construction studio dedicated to creating thoughtful spaces that combine modern design, timeless elegance, and functional living.",
 
     shortLocation: "Chennai, India",
+
+    address:
+        "4/26, Gnanamani St, Sathyamurthy Block, Ashok Nagar, Chennai, Tamil Nadu 600083",
 };
 
 // ---------------------------------------------

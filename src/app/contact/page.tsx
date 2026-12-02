@@ -12,6 +12,8 @@ export const metadata = createPageMetadata({
   path: "/contact",
 });
 
+const mapQuery = encodeURIComponent(STUDIO_INFO.address);
+
 const CONTACT_OPTIONS = [
   {
     label: "Email the studio",
@@ -99,6 +101,9 @@ export default function ContactPage() {
               <h2 className="mt-2 font-serif text-2xl font-normal">
                 {STUDIO_INFO.shortLocation}
               </h2>
+              <p className="mt-2 text-sm leading-relaxed text-ivory">
+                {STUDIO_INFO.address}
+              </p>
               <p className="mt-2 text-sm leading-relaxed text-stone">
                 Architecture, interiors, and construction shaped around
                 thoughtful everyday living.
@@ -136,13 +141,15 @@ export default function ContactPage() {
             <p className="text-[9px] font-semibold uppercase tracking-[0.26em] text-bronze">
               Studio Location
             </p>
-            <h2 className="mt-1 font-serif text-2xl">{STUDIO_INFO.shortLocation}</h2>
+            <h2 className="mt-1 max-w-3xl font-serif text-xl sm:text-2xl">
+              {STUDIO_INFO.address}
+            </h2>
             <p className="mt-1 text-xs text-stone">
-              City-level map; an exact SkyOzark street address has not been provided.
+              Visit the SkyOzark studio in Ashok Nagar, Chennai.
             </p>
           </div>
           <a
-            href="https://maps.google.com/?q=Chennai%2C%20India"
+            href={`https://maps.google.com/?q=${mapQuery}`}
             target="_blank"
             rel="noreferrer"
             className="text-xs text-ivory underline decoration-white/25 underline-offset-4 transition-colors hover:text-bronze"
@@ -151,8 +158,8 @@ export default function ContactPage() {
           </a>
         </div>
         <iframe
-          title="Approximate SkyOzark location in Chennai, India"
-          src="https://maps.google.com/maps?q=Chennai%2C%20India&z=12&output=embed"
+          title={`Map of the SkyOzark studio at ${STUDIO_INFO.address}`}
+          src={`https://maps.google.com/maps?q=${mapQuery}&z=16&output=embed`}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
           allowFullScreen

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { STUDIO_INFO } from "@/lib/studio-data";
 
 const FOOTER_LINKS = [
   { label: "About", href: "/about" },
@@ -59,7 +60,9 @@ export function SiteFooter() {
           >
             +91 97915 40113
           </a>
-          <p className="mt-2 text-sm text-stone">Chennai, India</p>
+          <p className="mt-2 max-w-xs text-sm leading-relaxed text-stone">
+            {STUDIO_INFO.address}
+          </p>
         </div>
       </div>
 
