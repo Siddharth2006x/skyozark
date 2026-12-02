@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { SpatialBackdrop } from "@/components/SpatialBackdrop";
 import { Reveal } from "@/components/Reveal";
+import { assetPath } from "@/lib/asset-path";
 import { createPageMetadata } from "@/lib/seo";
 import { STUDIO_INFO } from "@/lib/studio-data";
 
@@ -58,7 +59,7 @@ export default function InteriorDesignPage() {
                 >
                   <div className="relative aspect-[16/10] overflow-hidden rounded-[22px]">
                     <Image
-                      src={item.image}
+                      src={assetPath(item.image)}
                       alt={item.alt}
                       fill
                       sizes="(max-width: 1024px) 100vw, 50vw"
