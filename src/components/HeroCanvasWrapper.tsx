@@ -1,6 +1,8 @@
 
 "use client";
 
+import { assetPath } from "@/lib/asset-path";
+
 export function HeroCanvasWrapper() {
     return (
         <div
@@ -10,7 +12,7 @@ export function HeroCanvasWrapper() {
             <div
                 className="absolute inset-0 scale-105 bg-cover bg-center"
                 style={{
-                    backgroundImage: "url('/images/hero-horizon.jpg')",
+                    backgroundImage: `url('${assetPath("/images/hero-horizon.jpg")}')`,
                 }}
             />
 
