@@ -10,9 +10,9 @@ import { STUDIO_INFO } from "@/lib/studio-data";
 
 export const metadata = createPageMetadata({
   title: "Interior Design",
-  description: `Calm, tactile luxury interiors composed with natural stone, fluted timber, and layered lighting by ${STUDIO_INFO.displayName}.`,
+  description: `Interior design studies shaped around daily routines, daylight, storage, and material choices by ${STUDIO_INFO.displayName}.`,
   path: "/interior-design",
-  image: "/images/interior-living.jpg",
+  image: "/images/interior-living.webp",
   imageAlt: "SkyOzark luxury interior design study",
 });
 
@@ -21,29 +21,29 @@ const INTERIOR_PILLARS = [
     eyebrow: "01 · Spatial Composition",
     title: "Warm Minimalism & Travertine",
     description:
-      "Balanced proportions, limewash plasters, honed travertine hearths, and seamless indoor-outdoor thresholds that invite quiet stillness.",
-    image: "/images/interior-living.jpg",
-    alt: "Warm minimalist living room with travertine fireplace and oak ceiling",
+      "We shape a room around the way it is used: where people settle, what they reach for, how daylight changes, and which details deserve emphasis.",
+    image: "/images/interior-living.webp",
+    alt: "Photorealistic AI concept visualization of a warm living room",
   },
   {
     eyebrow: "02 · Bespoke Joinery",
     title: "Monolith Stone & Fluted Timber",
     description:
-      "Custom kitchen islands, architectural millwork, and champagne-bronze hardware crafted to millimeter precision by master artisans.",
-    image: "/images/interior-kitchen.jpg",
-    alt: "Minimalist kitchen with monolithic stone island and fluted walnut cabinetry",
+      "Storage, preparation, and shared meals each need a place. This study explores how a clear work surface and tactile finishes can support those routines.",
+    image: "/images/interior-kitchen.webp",
+    alt: "Photorealistic AI concept visualization of a contemporary kitchen",
   },
 ];
 
 export default function InteriorDesignPage() {
   return (
     <>
-      <SpatialBackdrop src="/images/interior-living.jpg" />
+      <SpatialBackdrop src="/images/interior-living.webp" />
       <PageHeader
         eyebrow="Interior Design"
-        title="Tactile Interiors Crafted for Calm Living"
-        italicWord="Calm"
-        description="Natural stone, warm timber, bespoke joinery, and atmospheric lighting composed as one continuous spatial experience."
+        title="Interiors for the everyday"
+        italicWord="everyday"
+        description="We bring layout, light, storage, and material choices together around the routines that make a place feel like yours."
         breadcrumbLabel="Interiors"
       />
 

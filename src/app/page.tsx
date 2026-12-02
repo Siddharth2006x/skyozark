@@ -17,7 +17,7 @@ import { Reveal } from "@/components/Reveal";
 import { createPageMetadata } from "@/lib/seo";
 import {
   SERVICE_PILLARS,
-  STUDIO_CREDENTIALS,
+  STUDIO_PILLARS,
   STUDIO_INFO,
 } from "@/lib/studio-data";
 
@@ -25,8 +25,8 @@ export const metadata = createPageMetadata({
   title: STUDIO_INFO.displayName,
   description: `${STUDIO_INFO.tagline} ${STUDIO_INFO.description}`,
   path: "/",
-  image: "/images/hero-horizon.jpg",
-  imageAlt: "SkyOzark — Designing Spaces That Inspire Living",
+  image: "/images/studio-hero.webp",
+  imageAlt: "Photorealistic AI concept visualization of a modern building at dusk",
 });
 
 const SERVICE_ICONS = {
@@ -59,15 +59,15 @@ export default function HomePage() {
         <div className="lg:col-span-7 lg:-translate-y-4">
           <Reveal>
             <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-bronze sm:text-[11px]">
-              Architecture <span aria-hidden="true">·</span> Construction
+              Architecture <span aria-hidden="true">·</span> Interiors
             </p>
             <h1 className="mt-4 max-w-[580px] font-serif text-4xl font-normal leading-[1.03] text-ivory sm:text-6xl lg:text-[3.75rem]">
-              Designing Spaces That{" "}
-              <span className="italic text-bronze">Inspire Living</span>
+              Architecture for{" "}
+              <span className="italic text-bronze">everyday life.</span>
             </h1>
             <p className="mt-5 max-w-[440px] text-sm leading-relaxed text-stone sm:text-base">
-              Modern architecture. Timeless elegance. Built for a better
-              tomorrow.
+              Places shaped by daylight, daily rituals, and the character of
+              where we build.
             </p>
             <div className="mt-5 flex flex-wrap items-center gap-3 sm:gap-4">
               <MagneticButton>
@@ -96,7 +96,7 @@ export default function HomePage() {
         </div>
 
         <div className="hidden flex-col items-end gap-1.5 lg:col-span-5 lg:flex lg:translate-y-20 lg:pr-14">
-          {STUDIO_CREDENTIALS.map((item, index) => (
+          {STUDIO_PILLARS.map((item, index) => (
             <Reveal key={item.label} delay={0.1 + index * 0.07}>
               <GlassTiltCard className="ios-glass-strong flex min-h-[78px] w-[252px] items-center justify-between rounded-[22px] px-4 py-2">
                 <div>

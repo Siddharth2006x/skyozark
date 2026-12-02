@@ -82,9 +82,9 @@ export default async function ProjectDetailPage({
               {project.description}
             </p>
             <p className="mt-4 text-sm leading-relaxed text-ash">
-              This concept study reflects SkyOzark&apos;s approach to thoughtful
-              architecture and interiors. Each project is shaped around its
-              context, practical needs, and the people who will experience it.
+              This is an illustrative design exploration, not a completed
+              client commission. The image is an AI-generated visualization
+              created for SkyOzark, not a photograph of a built project.
             </p>
             <Link
               href="/contact"

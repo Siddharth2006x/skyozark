@@ -3,10 +3,7 @@ import { ArrowRight } from "lucide-react";
 
 import { StudioPageFrame } from "@/components/StudioPageFrame";
 import { createPageMetadata } from "@/lib/seo";
-import {
-  REFERENCE_DESIGN_PROCESS,
-  STUDIO_PROCESS,
-} from "@/lib/studio-data";
+import { STUDIO_METHOD, STUDIO_PROCESS } from "@/lib/studio-data";
 
 export const metadata = createPageMetadata({
   title: "Process",
@@ -54,20 +51,19 @@ export default function ProcessPage() {
             <span className="italic text-bronze">the work.</span>
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-stone sm:text-base">
-            These complementary checkpoints keep everyday needs, site
-            conditions, budget, materials, and delivery in view throughout the
-            design journey.
+            These considerations shape how we discuss climate, movement,
+            comfort, and coordination alongside the project&apos;s main stages.
           </p>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {REFERENCE_DESIGN_PROCESS.map((stage, index) => (
+          {STUDIO_METHOD.map((stage, index) => (
             <article
-              key={stage.number}
+              key={stage.title}
               className="ios-glass ios-card-hover rounded-[24px] p-5 sm:p-6"
               style={{ animationDelay: `${index * 45}ms` }}
             >
               <p className="text-[9px] font-semibold uppercase tracking-[0.22em] text-bronze">
-                Design stage {stage.number}
+                {stage.eyebrow}
               </p>
               <h3 className="mt-3 font-serif text-xl font-normal">
                 {stage.title}

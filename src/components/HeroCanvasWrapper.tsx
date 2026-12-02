@@ -12,7 +12,7 @@ export function HeroCanvasWrapper() {
             <div
                 className="absolute inset-0 scale-105 bg-cover bg-center"
                 style={{
-                    backgroundImage: `url('${assetPath("/images/hero-horizon.jpg")}')`,
+                    backgroundImage: `url('${assetPath("/images/studio-hero.webp")}')`,
                 }}
             />
 

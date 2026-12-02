@@ -64,7 +64,7 @@ export default async function ServiceDetailPage({
         <div className="ios-glass relative aspect-[4/3] overflow-hidden rounded-[30px] p-2 sm:rounded-[36px]">
           <Image
             src={assetPath(service.image)}
-            alt={`${service.title} by SkyOzark`}
+            alt={`Photorealistic AI concept visualization for ${service.title}`}
             fill
             loading="eager"
             sizes="(max-width: 1024px) 100vw, 65vw"

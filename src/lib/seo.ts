@@ -15,8 +15,8 @@ export function createPageMetadata({
     title,
     description,
     path,
-    image = "/images/hero-horizon.jpg",
-    imageAlt = "SkyOzark architecture and interior design",
+    image = "/images/studio-hero.webp",
+    imageAlt = "Photorealistic AI concept visualization for SkyOzark",
 }: PageMetadataOptions): Metadata {
     const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 

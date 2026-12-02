@@ -6,8 +6,8 @@ import { StudioPageFrame } from "@/components/StudioPageFrame";
 import { createPageMetadata } from "@/lib/seo";
 import { assetPath } from "@/lib/asset-path";
 import {
-  REFERENCE_PRINCIPLES,
   STUDIO_INFO,
+  STUDIO_METHOD,
   STUDIO_PRINCIPLES,
 } from "@/lib/studio-data";
 
@@ -15,7 +15,7 @@ export const metadata = createPageMetadata({
   title: "About",
   description: STUDIO_INFO.description,
   path: "/about",
-  image: "/images/interior-living.jpg",
+  image: "/images/interior-living.webp",
 });
 
 export default function AboutPage() {
@@ -33,8 +33,8 @@ export default function AboutPage() {
       <div className="grid items-center gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
         <div className="ios-glass relative aspect-[16/10] overflow-hidden rounded-[30px] p-2 sm:rounded-[36px]">
           <Image
-            src={assetPath("/images/interior-living.jpg")}
-            alt="Warm, contemporary living space designed by SkyOzark"
+            src={assetPath("/images/interior-living.webp")}
+            alt="Photorealistic AI concept visualization of a warm living space"
             fill
             loading="eager"
             sizes="(max-width: 1024px) 100vw, 58vw"
@@ -50,10 +50,10 @@ export default function AboutPage() {
             One considered practice.
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-stone sm:text-base">
-            Based in {STUDIO_INFO.shortLocation}, we bring architecture,
-            interior design, and construction coordination together as one
-            cohesive studio practice. Each decision starts with listening and
-            ends with a space made for real life.
+            Based in {STUDIO_INFO.shortLocation}, SkyOzark works across
+            architecture and interiors. We turn observations about a place and
+            its daily use into practical design questions, then develop those
+            questions into a clear spatial direction.
           </p>
           <Link
             href="/services"
@@ -91,15 +91,15 @@ export default function AboutPage() {
       <section className="mt-14">
         <div className="mb-6 max-w-2xl">
           <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-bronze">
-            How We Work
+            Design Considerations
           </p>
           <h2 className="mt-3 font-serif text-3xl font-normal sm:text-4xl">
-            Practical thinking,{" "}
-            <span className="italic text-bronze">considered together.</span>
+            Small decisions,{" "}
+            <span className="italic text-bronze">felt every day.</span>
           </h2>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {REFERENCE_PRINCIPLES.map((item, index) => (
+          {STUDIO_METHOD.map((item, index) => (
             <article
               key={item.title}
               className="ios-glass ios-card-hover rounded-[24px] p-5 sm:p-6"

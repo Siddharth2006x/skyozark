@@ -5,7 +5,7 @@ import { SpatialBackdrop } from "@/components/SpatialBackdrop";
 export default function NotFound() {
   return (
     <>
-      <SpatialBackdrop src="/images/hero-horizon.jpg" />
+      <SpatialBackdrop src="/images/studio-hero.webp" />
       <section className="flex min-h-[75vh] items-center justify-center px-6 pt-28 text-center text-ivory">
       <div className="ios-glass-strong max-w-lg rounded-[32px] p-10">
         <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-bronze">

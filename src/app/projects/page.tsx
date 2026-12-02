@@ -5,30 +5,27 @@ import { ArrowUpRight } from "lucide-react";
 import { StudioPageFrame } from "@/components/StudioPageFrame";
 import { assetPath } from "@/lib/asset-path";
 import { createPageMetadata } from "@/lib/seo";
-import {
-  REFERENCE_PORTFOLIO_OVERVIEW,
-  STUDIO_PROJECTS,
-} from "@/lib/studio-data";
+import { STUDIO_PROJECTS } from "@/lib/studio-data";
 
 export const metadata = createPageMetadata({
   title: "Projects",
   description:
-    "Explore architectural and interior concept studies by SkyOzark.",
+    "Explore photorealistic AI concept visualizations for architecture and interiors by SkyOzark.",
   path: "/projects",
-  image: "/images/arch-villa.jpg",
+  image: "/images/modern-villa.webp",
 });
 
 export default function ProjectsPage() {
   return (
     <StudioPageFrame
-      eyebrow="Selected Studies"
+      eyebrow="Concept Studies"
       title={
         <>
           Made for life,{" "}
           <span className="italic text-bronze">in every detail.</span>
         </>
       }
-      description="A selection of ideas exploring form, material, and the considered details that shape our architectural and interior design practice."
+      description="Photorealistic AI concept visualizations exploring how light, movement, and material can give different spaces their character."
     >
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {STUDIO_PROJECTS.map((project, index) => (
@@ -71,67 +68,11 @@ export default function ProjectsPage() {
           </Link>
         ))}
       </div>
-      <section className="ios-glass-strong mt-14 rounded-[30px] p-6 sm:p-9">
-        <p className="text-[9px] font-semibold uppercase tracking-[0.26em] text-bronze">
-          Reference portfolio data
-        </p>
-        <div className="mt-3 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <h2 className="font-serif text-3xl font-normal">
-              Locations represented
-            </h2>
-            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-stone">
-              The supplied public reference lists{" "}
-              {REFERENCE_PORTFOLIO_OVERVIEW.studies} case studies and{" "}
-              {REFERENCE_PORTFOLIO_OVERVIEW.imageViews} gallery views across
-              these locations. This source data is separate from the SkyOzark
-              concept studies above.
-            </p>
-          </div>
-          <a
-            href="https://zaraarchitects.com/projects"
-            target="_blank"
-            rel="noreferrer"
-            className="text-xs text-stone underline decoration-white/25 underline-offset-4 transition-colors hover:text-ivory"
-          >
-            View the source portfolio
-          </a>
-        </div>
-        <div className="mt-6 grid gap-3 sm:grid-cols-3">
-          {REFERENCE_PORTFOLIO_OVERVIEW.locations.map((location) => (
-            <div
-              key={location.name}
-              className="ios-glass rounded-[20px] p-4"
-            >
-              <p className="font-serif text-xl">{location.name}</p>
-              <p className="mt-2 text-xs text-stone">
-                {location.studies} studies · {location.imageViews} gallery
-                views
-              </p>
-            </div>
-          ))}
-        </div>
-        <div className="mt-8 border-t border-white/10 pt-6">
-          <p className="text-[9px] font-semibold uppercase tracking-[0.22em] text-bronze">
-            Source-listed case studies
-          </p>
-          <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {REFERENCE_PORTFOLIO_OVERVIEW.projects.map((project) => (
-              <div
-                key={project.title}
-                className="rounded-[18px] border border-white/10 bg-white/[0.025] px-4 py-3"
-              >
-                <p className="font-serif text-lg text-ivory">
-                  {project.title}
-                </p>
-                <p className="mt-1 text-[11px] text-stone">
-                  {project.location} · {project.imageViews} gallery views
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <p className="ios-glass mt-8 rounded-[20px] px-5 py-4 text-sm leading-relaxed text-stone">
+        These are illustrative design explorations, not records of completed
+        client commissions. The images are AI-generated visualizations, not
+        photographs of completed projects.
+      </p>
     </StudioPageFrame>
   );
 }

@@ -4,17 +4,10 @@ import {
   ArrowRight,
   ArrowUpRight,
   Building2,
-  CheckCircle2,
-  ClipboardCheck,
   Compass,
   Hammer,
-  Layers,
-  Leaf,
-  Map,
-  MessageCircle,
   Ruler,
   Sofa,
-  Wallet,
 } from "lucide-react";
 
 import { FeaturedProjectsSection } from "@/components/FeaturedProjectsSection";
@@ -23,13 +16,10 @@ import { Reveal } from "@/components/Reveal";
 import { assetPath } from "@/lib/asset-path";
 import {
   ALL_SERVICES,
-  REFERENCE_CLIENT_THEMES,
-  REFERENCE_DESIGN_PROCESS,
-  REFERENCE_PORTFOLIO_OVERVIEW,
-  REFERENCE_PRINCIPLES,
-  REFERENCE_STUDIO_HIGHLIGHTS,
-  REFERENCE_TEAM_ROLES,
+  STUDIO_COLLABORATION_ROLES,
   STUDIO_INFO,
+  STUDIO_PRINCIPLES,
+  STUDIO_PROCESS,
 } from "@/lib/studio-data";
 
 const SERVICE_ICONS = {
@@ -38,12 +28,6 @@ const SERVICE_ICONS = {
   building: Building2,
   hammer: Hammer,
   ruler: Ruler,
-  wallet: Wallet,
-  layers: Layers,
-  clipboard: ClipboardCheck,
-  message: MessageCircle,
-  leaf: Leaf,
-  map: Map,
 } as const;
 
 export function HomeLandingSections() {
@@ -58,8 +42,8 @@ export function HomeLandingSections() {
             <Reveal>
               <div className="ios-glass relative aspect-[16/11] overflow-hidden rounded-[30px] p-2 sm:rounded-[36px]">
                 <Image
-                  src={assetPath("/images/interior-living.jpg")}
-                  alt="A thoughtfully planned contemporary interior"
+                  src={assetPath("/images/interior-living.webp")}
+                  alt="Photorealistic AI concept visualization of a calm living space"
                   fill
                   loading="lazy"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -73,31 +57,17 @@ export function HomeLandingSections() {
                 The Practice
               </p>
               <h2 className="mt-3 font-serif text-4xl font-normal leading-tight sm:text-5xl">
-                Design that supports{" "}
-                <span className="italic text-bronze">real life.</span>
+                Design that starts{" "}
+                <span className="italic text-bronze">with listening.</span>
               </h2>
               <p className="mt-5 text-sm leading-relaxed text-stone sm:text-base">
                 {STUDIO_INFO.description}
               </p>
               <p className="mt-4 text-sm leading-relaxed text-stone sm:text-base">
-                Good interiors are measured by how well people can live and
-                work in them. We bring practical planning, cost awareness, and
-                design care together so each space feels useful as well as
-                considered.
+                We work from specific questions: where does the afternoon sun
+        fall, what needs to be close at hand, and how should one room lead into
+        another? The answers give each project its own direction.
               </p>
-              <div className="ios-glass-strong mt-6 rounded-[22px] p-5">
-                <div className="flex items-start gap-3">
-                  <CheckCircle2
-                    className="mt-0.5 h-5 w-5 shrink-0 text-bronze"
-                    aria-hidden="true"
-                  />
-                  <p className="text-sm leading-relaxed text-stone">
-                    We think of interiors as the setting for everyday moments:
-                    places that should remain comfortable, clear, and useful
-                    over time.
-                  </p>
-                </div>
-              </div>
               <Link
                 href="/about"
                 className="group mt-6 inline-flex items-center gap-2 rounded-full bg-bronze px-5 py-3 text-xs font-semibold text-obsidian transition-colors hover:bg-ivory"
@@ -111,8 +81,8 @@ export function HomeLandingSections() {
             </Reveal>
           </div>
 
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {REFERENCE_PRINCIPLES.map((principle, index) => (
+          <div className="mt-12 grid gap-4 md:grid-cols-3">
+            {STUDIO_PRINCIPLES.map((principle, index) => (
               <Reveal key={principle.title} delay={index * 0.045}>
                 <article className="ios-glass ios-card-hover h-full rounded-[24px] p-5 sm:p-6">
                   <p className="text-[9px] font-semibold uppercase tracking-[0.22em] text-bronze">
@@ -142,27 +112,27 @@ export function HomeLandingSections() {
                 Our Expertise
               </p>
               <h2 className="mt-3 font-serif text-4xl font-normal sm:text-5xl">
-                Shaping spaces with{" "}
-                <span className="italic text-bronze">intention.</span>
+                Thoughtful work,{" "}
+                <span className="italic text-bronze">from first sketch.</span>
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-stone sm:text-base">
-                Architecture and interior design meet practical planning,
-                clear budgets, and buildable decisions across every phase.
+                Explore the ways SkyOzark can help shape a home, interior, or
+                existing space.
               </p>
             </div>
           </Reveal>
 
-          <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {ALL_SERVICES.map((service, index) => {
               const Icon = SERVICE_ICONS[service.icon];
 
               return (
-                <Reveal key={service.id} delay={(index % 4) * 0.035}>
+                <Reveal key={service.id} delay={index * 0.035}>
                   <Link href={service.href} className="group block h-full">
                     <GlassTiltCard className="ios-glass relative flex min-h-[310px] h-full flex-col justify-end overflow-hidden rounded-[26px] p-5">
                       <Image
                         src={assetPath(service.image)}
-                        alt={`${service.title} study`}
+                        alt={`${service.title} AI concept visualization`}
                         fill
                         loading="lazy"
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
@@ -200,19 +170,19 @@ export function HomeLandingSections() {
           <div className="ios-glass-strong mt-8 flex flex-col gap-5 rounded-[26px] p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
             <div>
               <p className="text-[9px] font-semibold uppercase tracking-[0.26em] text-bronze">
-                From concept to completion
+                A clear starting point
               </p>
               <p className="mt-2 max-w-2xl text-sm leading-relaxed text-stone">
-                Our expertise spans early planning through detailed interior
-                execution, guided by practicality, clear decisions, and
-                responsible delivery.
+                Every commission has its own scope. We begin by talking through
+                the place, your priorities, and what kind of support would be
+                useful.
               </p>
             </div>
             <Link
               href="/services"
               className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-bronze px-5 py-3 text-xs font-semibold text-obsidian transition-colors hover:bg-ivory"
             >
-              View all services
+              View services
               <ArrowRight
                 className="h-4 w-4 transition-transform group-hover:translate-x-1"
                 aria-hidden="true"
@@ -222,150 +192,29 @@ export function HomeLandingSections() {
         </div>
       </section>
 
-      <section
-        id="source-highlights"
-        className="border-y hairline-border bg-charcoal/45 px-5 py-20 text-ivory sm:px-8 lg:py-24"
-      >
-        <div className="mx-auto max-w-7xl">
-          <Reveal>
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-              <div className="max-w-3xl">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-bronze">
-                  Reference Site Highlights
-                </p>
-                <h2 className="mt-3 font-serif text-4xl font-normal sm:text-5xl">
-                  A studio profile,{" "}
-                  <span className="italic text-bronze">as published.</span>
-                </h2>
-              </div>
-              <a
-                href="https://zaraarchitects.com"
-                target="_blank"
-                rel="noreferrer"
-                className="text-xs text-stone underline decoration-white/25 underline-offset-4 transition-colors hover:text-ivory"
-              >
-                Source: Zara Architects
-              </a>
-            </div>
-            <p className="mt-4 max-w-3xl text-sm leading-relaxed text-stone">
-              These figures are claims shown on the supplied Zara Architects
-              website. They are attributed to that source and are not SkyOzark
-              performance claims.
-            </p>
-          </Reveal>
-          <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {REFERENCE_STUDIO_HIGHLIGHTS.map((item, index) => (
-              <Reveal key={item.label} delay={index * 0.035}>
-                <div className="ios-glass ios-card-hover rounded-[22px] p-5">
-                  <p className="font-serif text-3xl text-bronze">{item.value}</p>
-                  <p className="mt-2 text-xs font-medium text-ivory">
-                    {item.label}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <FeaturedProjectsSection />
 
       <section
-        id="reference-projects"
-        className="bg-charcoal/40 px-5 py-20 text-ivory sm:px-8 lg:py-24"
+        id="client-stories"
+        className="border-y hairline-border bg-charcoal/40 px-5 py-20 text-ivory sm:px-8 lg:py-24"
       >
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-5xl">
           <Reveal>
-            <div className="max-w-3xl">
+            <div className="ios-glass-strong rounded-[30px] p-7 sm:p-10">
               <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-bronze">
-                Reference Portfolio
+                Client Stories
               </p>
-              <h2 className="mt-3 font-serif text-4xl font-normal sm:text-5xl">
-                Places and studies{" "}
-                <span className="italic text-bronze">listed by the source.</span>
+              <h2 className="mt-3 font-serif text-3xl font-normal sm:text-4xl">
+                Good work deserves{" "}
+                <span className="italic text-bronze">honest context.</span>
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-stone">
-                This index summarizes the project names, locations, and gallery
-                counts shown on the reference site. It is separate from the
-                SkyOzark studies above.
+              <p className="mt-4 max-w-3xl text-sm leading-relaxed text-stone sm:text-base">
+                There are no client testimonials published here at present.
+                When a client chooses to share their experience, we will only
+                feature it with their permission and in their own words.
               </p>
             </div>
           </Reveal>
-          <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {REFERENCE_PORTFOLIO_OVERVIEW.projects.map((project, index) => (
-              <Reveal key={project.title} delay={(index % 3) * 0.04}>
-                <article className="ios-glass ios-card-hover rounded-[22px] p-5">
-                  <p className="font-serif text-xl">{project.title}</p>
-                  <p className="mt-2 text-xs text-stone">
-                    {project.location} · {project.imageViews} gallery views
-                  </p>
-                </article>
-              </Reveal>
-            ))}
-          </div>
-          <p className="mt-5 text-[10px] text-stone/80">
-            Source:{" "}
-            <a
-              href="https://zaraarchitects.com/projects"
-              target="_blank"
-              rel="noreferrer"
-              className="underline decoration-white/20 underline-offset-4 hover:text-ivory"
-            >
-              Zara Architects project listing
-            </a>
-            .
-          </p>
-        </div>
-      </section>
-
-      <section
-        id="client-experiences"
-        className="border-y hairline-border bg-obsidian px-5 py-20 text-ivory sm:px-8 lg:py-24"
-      >
-        <div className="mx-auto max-w-7xl">
-          <Reveal>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-bronze">
-              Client Experiences
-            </p>
-            <h2 className="mt-3 font-serif text-4xl font-normal sm:text-5xl">
-              What the feedback{" "}
-              <span className="italic text-bronze">emphasizes.</span>
-            </h2>
-            <p className="mt-4 max-w-3xl text-sm leading-relaxed text-stone">
-              The following themes are a paraphrased overview of the client
-              reviews published on the reference site. They are not presented
-              as SkyOzark testimonials.
-            </p>
-          </Reveal>
-          <div className="mt-8 grid gap-4 md:grid-cols-3">
-            {REFERENCE_CLIENT_THEMES.map((item, index) => (
-              <Reveal key={item.title} delay={index * 0.06}>
-                <article className="ios-glass ios-card-hover h-full rounded-[26px] p-6 sm:p-7">
-                  <p className="font-serif text-3xl text-bronze">
-                    0{index + 1}
-                  </p>
-                  <h3 className="mt-4 font-serif text-2xl font-normal">
-                    {item.title}
-                  </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-stone">
-                    {item.description}
-                  </p>
-                </article>
-              </Reveal>
-            ))}
-          </div>
-          <p className="mt-5 text-[10px] text-stone/80">
-            Source:{" "}
-            <a
-              href="https://zaraarchitects.com"
-              target="_blank"
-              rel="noreferrer"
-              className="underline decoration-white/20 underline-offset-4 hover:text-ivory"
-            >
-              Zara Architects public website
-            </a>
-            . Original review wording and names are not reproduced here.
-          </p>
         </div>
       </section>
 
@@ -378,24 +227,24 @@ export function HomeLandingSections() {
             <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
               <div className="max-w-3xl">
                 <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-bronze">
-                  Team & Collaboration
+                  How We Collaborate
                 </p>
                 <h2 className="mt-3 font-serif text-4xl font-normal sm:text-5xl">
-                  Every perspective{" "}
-                  <span className="italic text-bronze">has a part to play.</span>
+                  Different skills,{" "}
+                  <span className="italic text-bronze">one clear brief.</span>
                 </h2>
               </div>
               <Link
                 href="/team"
                 className="ios-pill inline-flex items-center gap-2 self-start rounded-full px-5 py-3 text-xs font-medium text-ivory transition-colors hover:border-bronze/50 hover:text-bronze sm:self-auto"
               >
-                View team roles
+                How we work together
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
           </Reveal>
-          <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {REFERENCE_TEAM_ROLES.map((role, index) => (
+          <div className="mt-7 grid gap-3 md:grid-cols-3">
+            {STUDIO_COLLABORATION_ROLES.map((role, index) => (
               <Reveal key={role.number} delay={index * 0.045}>
                 <article className="ios-glass ios-card-hover h-full rounded-[22px] p-5">
                   <p className="font-serif text-2xl text-bronze">
@@ -411,9 +260,9 @@ export function HomeLandingSections() {
               </Reveal>
             ))}
           </div>
-          <p className="mt-4 text-[10px] text-stone/80">
-            Role summaries reflect the supplied reference team page; no
-            individual names are presented as SkyOzark staff.
+          <p className="mt-4 text-[10px] leading-relaxed text-stone/80">
+            These are project functions, not named staff profiles. Contributors
+            are confirmed to suit each project&apos;s agreed scope.
           </p>
         </div>
       </section>
@@ -426,21 +275,21 @@ export function HomeLandingSections() {
           <Reveal>
             <div className="max-w-3xl">
               <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-bronze">
-                Our Methodology
+                Our Process
               </p>
               <h2 className="mt-3 font-serif text-4xl font-normal sm:text-5xl">
-                A thoughtful path{" "}
-                <span className="italic text-bronze">through each project.</span>
+                From first questions{" "}
+                <span className="italic text-bronze">to clear next steps.</span>
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-stone">
-                These design checkpoints adapt to each project while keeping
-                the people, place, budget, and built outcome in view.
+                The sequence adapts to the scope. At each stage, we make the
+                next decision visible before moving on.
               </p>
             </div>
           </Reveal>
           <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {REFERENCE_DESIGN_PROCESS.map((stage, index) => (
-              <Reveal key={stage.number} delay={(index % 4) * 0.04}>
+            {STUDIO_PROCESS.slice(0, 4).map((stage, index) => (
+              <Reveal key={stage.number} delay={index * 0.04}>
                 <article className="ios-glass ios-card-hover h-full rounded-[22px] p-5">
                   <p className="text-[9px] font-semibold uppercase tracking-[0.22em] text-bronze">
                     Step {stage.number}
@@ -460,11 +309,11 @@ export function HomeLandingSections() {
               href="/process"
               className="ios-pill inline-flex items-center gap-2 rounded-full px-5 py-3 text-xs font-medium text-ivory transition-colors hover:border-bronze/50 hover:text-bronze"
             >
-              View full process
+              See all stages
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <Link
-              href="/team"
+              href="/contact"
               className="ios-pill inline-flex items-center gap-2 rounded-full px-5 py-3 text-xs font-medium text-ivory transition-colors hover:border-bronze/50 hover:text-bronze"
             >
               Meet the studio
@@ -481,22 +330,22 @@ export function HomeLandingSections() {
         <div className="pointer-events-none absolute left-1/2 top-1/2 h-80 w-[44rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-bronze/10 blur-[140px]" />
         <div className="ios-glass-strong relative mx-auto max-w-5xl rounded-[32px] px-6 py-12 text-center sm:px-12 sm:py-16">
           <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-bronze">
-            Let&apos;s Collaborate
+            Start a Conversation
           </p>
           <h2 className="mt-4 font-serif text-4xl font-normal leading-tight sm:text-6xl">
-            Ready to begin{" "}
-            <span className="italic text-bronze">your project?</span>
+            Tell us about{" "}
+            <span className="italic text-bronze">your place.</span>
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-stone sm:text-base">
-            Share your goals with the SkyOzark studio and start a conversation
-            about the space you want to create.
+            Share what you are considering, what matters most, and where you
+            would like a project to go next.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link
               href="/contact"
               className="group inline-flex items-center gap-2 rounded-full bg-bronze px-6 py-3.5 text-xs font-semibold text-obsidian transition-colors hover:bg-ivory"
             >
-              Book a consultation
+              Contact SkyOzark
               <ArrowRight
                 className="h-4 w-4 transition-transform group-hover:translate-x-1"
                 aria-hidden="true"
@@ -506,13 +355,12 @@ export function HomeLandingSections() {
               href="/projects"
               className="ios-pill inline-flex items-center gap-2 rounded-full px-5 py-3.5 text-xs font-medium text-ivory transition-colors hover:border-bronze/50 hover:text-bronze"
             >
-              View our work
+              Browse concept studies
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
           <p className="mt-7 text-[10px] leading-relaxed tracking-wide text-stone">
-            Practical design · Budget clarity · Hands-on coordination ·
-            Client-first collaboration
+            Place · Use · Material · Light
           </p>
         </div>
       </section>

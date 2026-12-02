@@ -1,16 +1,9 @@
-
 export type ServiceIconKey =
     | "compass"
     | "sofa"
     | "building"
     | "hammer"
-    | "ruler"
-    | "wallet"
-    | "layers"
-    | "clipboard"
-    | "message"
-    | "leaf"
-    | "map";
+    | "ruler";
 
 export interface ServicePillar {
     id: string;
@@ -30,7 +23,7 @@ export interface StudioProject {
     description: string;
 }
 
-export interface StudioCredential {
+export interface StudioPillar {
     value: string;
     label: string;
     detail: string;
@@ -48,27 +41,24 @@ export interface StudioStage {
     description: string;
 }
 
-// ---------------------------------------------
-// STUDIO INFORMATION
-// ---------------------------------------------
+export interface StudioCollaborationRole {
+    number: string;
+    title: string;
+    description: string;
+    responsibilities: string[];
+    approach: string;
+    focus: string;
+}
 
 export const STUDIO_INFO = {
     displayName: "SkyOzark",
-
-    tagline: "Designing Spaces That Inspire Living.",
-
+    tagline: "Architecture for the pace of everyday life.",
     description:
-        "SkyOzark is an architecture, interior design, and construction studio dedicated to creating thoughtful spaces that combine modern design, timeless elegance, and functional living.",
-
+        "SkyOzark is a Chennai-based architecture and interiors studio. We explore light, shade, movement, and material to shape places around the people who use them.",
     shortLocation: "Chennai, India",
-
     address:
         "4/26, Gnanamani St, Sathyamurthy Block, Ashok Nagar, Chennai, Tamil Nadu 600083",
 };
-
-// ---------------------------------------------
-// SERVICES
-// ---------------------------------------------
 
 export const SERVICE_PILLARS = [
     {
@@ -77,8 +67,8 @@ export const SERVICE_PILLARS = [
         href: "/services/architecture",
         icon: "compass",
         description:
-            "Context-led architecture that brings clarity, proportion, and a lasting connection to place.",
-        image: "/images/arch-villa.jpg",
+            "We begin with the character of a site, then work through light, privacy, movement, and form to find a clear architectural idea.",
+        image: "/images/modern-villa.webp",
     },
     {
         id: "interior-design",
@@ -86,17 +76,17 @@ export const SERVICE_PILLARS = [
         href: "/services/interior-design",
         icon: "sofa",
         description:
-            "Considered interiors shaped by natural materials, thoughtful light, and the rhythms of everyday life.",
-        image: "/images/interior-living.jpg",
+            "Layouts, surfaces, and lighting are composed around daily routines, with comfort and upkeep considered alongside appearance.",
+        image: "/images/interior-living.webp",
     },
     {
         id: "construction",
-        title: "Construction",
+        title: "Project Coordination",
         href: "/services/construction",
         icon: "building",
         description:
-            "Careful coordination and quality-minded execution that carry design intent through to completion.",
-        image: "/images/arch-commercial.jpg",
+            "Drawings, decisions, and site conversations are kept connected so the design intent is easier to interpret as work progresses.",
+        image: "/images/studio-hero.webp",
     },
     {
         id: "renovation",
@@ -104,20 +94,20 @@ export const SERVICE_PILLARS = [
         href: "/services/renovation",
         icon: "hammer",
         description:
-            "A sensitive renewal of existing spaces, balancing what is worth keeping with what can work better.",
-        image: "/images/interior-kitchen.jpg",
+            "We look closely at what an existing space already offers, then plan changes that make it work better without losing its character.",
+        image: "/images/interior-kitchen.webp",
     },
 ] satisfies ServicePillar[];
 
-export const REFERENCE_SERVICES: ServicePillar[] = [
+export const ADDITIONAL_STUDIO_SERVICES: ServicePillar[] = [
     {
         id: "architectural-design",
-        title: "Architectural Design",
+        title: "Architectural Concept Design",
         href: "/services/architectural-design",
         icon: "compass",
         description:
-            "Developing exterior form and architectural character in step with function, context, and interior planning.",
-        image: "/images/arch-villa.jpg",
+            "Compare early massing and layout ideas to identify a direction that responds to the brief and the character of the site.",
+        image: "/images/modern-villa.webp",
     },
     {
         id: "space-planning",
@@ -125,427 +115,273 @@ export const REFERENCE_SERVICES: ServicePillar[] = [
         href: "/services/space-planning",
         icon: "ruler",
         description:
-            "Organizing layouts around usable flow, proportions, natural light, ventilation, and day-to-day needs.",
-        image: "/images/interior-living.jpg",
+            "Test room sizes, connections, storage, and circulation before committing to a detailed design.",
+        image: "/images/interior-living.webp",
     },
     {
         id: "residential-interiors",
-        title: "Residential Interiors",
+        title: "Home Interiors",
         href: "/services/residential-interiors",
         icon: "sofa",
         description:
-            "Shaping comfortable, functional homes around the routines, priorities, and character of the people who live there.",
-        image: "/images/interior-kitchen.jpg",
+            "Develop an interior direction around the household's routines, preferred atmosphere, and practical needs.",
+        image: "/images/interior-living.webp",
     },
     {
         id: "commercial-interiors",
-        title: "Commercial Interiors",
+        title: "Workplace Interiors",
         href: "/services/commercial-interiors",
         icon: "building",
         description:
-            "Creating work environments that support focus, business identity, and a welcoming everyday experience.",
-        image: "/images/arch-commercial.jpg",
+            "Explore how work areas, shared rooms, and quieter corners can support the daily rhythm of a team.",
+        image: "/images/studio-hero.webp",
     },
     {
         id: "budget-planning",
-        title: "Budget Planning",
+        title: "Scope & Cost Priorities",
         href: "/services/budget-planning",
-        icon: "wallet",
+        icon: "building",
         description:
-            "Making cost priorities visible early so design choices remain practical and achievable throughout delivery.",
-        image: "/images/interior-kitchen.jpg",
+            "Set out project priorities and identify which design choices need early cost discussion with the appointed professionals.",
+        image: "/images/interior-kitchen.webp",
     },
     {
         id: "material-selection",
-        title: "Material Selection",
+        title: "Material Studies",
         href: "/services/material-selection",
-        icon: "layers",
+        icon: "sofa",
         description:
-            "Choosing finishes with attention to their intended use, durability, comfort, and ongoing care.",
-        image: "/images/interior-living.jpg",
+            "Compare finishes for appearance, touch, maintenance, and how they relate to the other surfaces in a room.",
+        image: "/images/interior-kitchen.webp",
     },
     {
         id: "execution-coordination",
-        title: "Execution Coordination",
+        title: "Design Coordination",
         href: "/services/execution-coordination",
-        icon: "clipboard",
+        icon: "building",
         description:
-            "Coordinating design intent with site work through regular review, clear drawings, and quality checks.",
-        image: "/images/arch-commercial.jpg",
+            "Keep drawings, design decisions, and project questions aligned with the agreed role and scope.",
+        image: "/images/studio-hero.webp",
     },
     {
         id: "client-guidance",
-        title: "Client Guidance",
+        title: "Design Conversations",
         href: "/services/client-guidance",
-        icon: "message",
+        icon: "sofa",
         description:
-            "Keeping communication and decisions clear so clients can participate confidently at every stage.",
-        image: "/images/interior-living.jpg",
+            "Work through options together, recording the choices that shape the next stage of the design.",
+        image: "/images/interior-living.webp",
     },
     {
         id: "urban-planning",
-        title: "Urban Planning",
+        title: "Site Framework Studies",
         href: "/services/urban-planning",
-        icon: "map",
+        icon: "compass",
         description:
-            "Discussing planning needs that connect individual projects with their wider site and surroundings.",
-        image: "/images/arch-commercial.jpg",
+            "Map the relationships between access, open space, building edges, and movement across a larger site.",
+        image: "/images/landscape-residence.webp",
     },
     {
         id: "sustainable-design",
-        title: "Sustainable Design",
+        title: "Climate & Comfort Studies",
         href: "/services/sustainable-design",
-        icon: "leaf",
+        icon: "hammer",
         description:
-            "Considering long-term use, material choices, and environmental responsibility as part of design decisions.",
-        image: "/images/arch-villa.jpg",
+            "Explore how shade, orientation, ventilation, and material choices could influence comfort in a specific project.",
+        image: "/images/modern-villa.webp",
     },
     {
         id: "consultation",
-        title: "Consultation",
+        title: "Initial Consultation",
         href: "/services/consultation",
-        icon: "message",
+        icon: "sofa",
         description:
-            "An early conversation to clarify the brief, practical priorities, and possible next steps for a project.",
-        image: "/images/interior-kitchen.jpg",
+            "Use an introductory conversation to outline the place, the questions you are considering, and possible next steps.",
+        image: "/images/interior-kitchen.webp",
     },
 ];
 
 export const ALL_SERVICES: ServicePillar[] = [
     ...SERVICE_PILLARS,
-    ...REFERENCE_SERVICES,
+    ...ADDITIONAL_STUDIO_SERVICES,
 ];
 
 export const STUDIO_PROJECTS: StudioProject[] = [
     {
         slug: "architecture-in-the-landscape",
-        title: "Architecture in the Landscape",
-        category: "Residential · Concept study",
-        image: "/images/arch-villa.jpg",
-        alt: "Contemporary residence nestled into a natural landscape",
+        title: "Courtyard Light Study",
+        category: "Residential concept · AI visualization",
+        image: "/images/modern-villa.webp",
+        alt: "Photorealistic AI concept visualization of a contemporary villa",
         description:
-            "A calm, contemporary residence shaped around its landscape, with generous glazing and a warm relationship between inside and out.",
+            "An unbuilt home study that uses a planted court and deep roof edges to soften daylight and create a sheltered transition between indoors and out.",
     },
     {
         slug: "a-study-in-warmth",
-        title: "A Study in Warmth",
-        category: "Interiors · Concept study",
-        image: "/images/interior-kitchen.jpg",
-        alt: "Warm contemporary interior with natural materials",
+        title: "Quiet Morning",
+        category: "Interior concept · AI visualization",
+        image: "/images/interior-kitchen.webp",
+        alt: "Photorealistic AI concept visualization of a warm kitchen",
         description:
-            "An interior study in tactile materials, soft natural light, and a quiet palette designed to make daily rituals feel considered.",
+            "A domestic interior exploration pairing a calm work surface with warm timber tones, open daylight, and room for everyday rituals.",
     },
     {
         slug: "modern-workspaces",
-        title: "Modern Workspaces",
-        category: "Architecture · Concept study",
-        image: "/images/arch-commercial.jpg",
-        alt: "Contemporary commercial architecture",
+        title: "Open Frame",
+        category: "Workplace concept · AI visualization",
+        image: "/images/studio-hero.webp",
+        alt: "Photorealistic AI concept visualization of a modern workplace building",
         description:
-            "A flexible workspace concept balancing a clear architectural identity with the comfort and focus of its occupants.",
+            "A speculative shared-work setting organized around a clear central route, filtered light, and places to pause between tasks.",
     },
 ];
 
-export const REFERENCE_PORTFOLIO_OVERVIEW = {
-    studies: 6,
-    imageViews: 18,
-    projects: [
-        {
-            title: "Urban Sanctuary",
-            location: "Chennai, Tamil Nadu",
-            imageViews: 2,
-        },
-        {
-            title: "Modern Haven",
-            location: "Chennai, Tamil Nadu",
-            imageViews: 3,
-        },
-        {
-            title: "Project Alpha",
-            location: "Bangalore, Karnataka",
-            imageViews: 3,
-        },
-        {
-            title: "Project Beta",
-            location: "Bangalore, Karnataka",
-            imageViews: 5,
-        },
-        {
-            title: "Project Gamma",
-            location: "Bangalore, Karnataka",
-            imageViews: 2,
-        },
-        {
-            title: "Hilltop Retreat",
-            location: "Yercaud, Tamil Nadu",
-            imageViews: 3,
-        },
-    ],
-    locations: [
-        { name: "Chennai, Tamil Nadu", studies: 2, imageViews: 5 },
-        { name: "Bengaluru, Karnataka", studies: 3, imageViews: 10 },
-        { name: "Yercaud, Tamil Nadu", studies: 1, imageViews: 3 },
-    ],
-};
-
-// ---------------------------------------------
-// STUDIO CREDENTIALS
-// ---------------------------------------------
-
-export const STUDIO_CREDENTIALS: StudioCredential[] = [
+export const STUDIO_PILLARS: StudioPillar[] = [
     {
         value: "01",
-        label: "Thoughtful Design",
-        detail: "Spaces shaped around people",
+        label: "Start with the site",
+        detail: "Read its light, edges, and everyday context",
     },
     {
         value: "02",
-        label: "Modern Architecture",
-        detail: "A balance of form and function",
+        label: "Make room to live",
+        detail: "Let real routines guide the plan",
     },
     {
         value: "03",
-        label: "Interior Excellence",
-        detail: "Details that elevate everyday living",
+        label: "Choose with care",
+        detail: "Keep materials useful and considered",
     },
 ];
 
-// ---------------------------------------------
-// STUDIO PRINCIPLES
-// ---------------------------------------------
-
 export const STUDIO_PRINCIPLES: StudioPrinciple[] = [
     {
-        eyebrow: "01 / DESIGN",
-        title: "Purposeful Spaces",
+        eyebrow: "01 / PLACE",
+        title: "Begin with what is there",
         description:
-            "Every space begins with understanding how people live, work, and interact. We create thoughtful designs that bring comfort, functionality, and meaning together.",
+            "Before adding form, we look at the sun, the street, existing trees, neighboring edges, and the qualities worth carrying forward.",
     },
     {
-        eyebrow: "02 / CRAFT",
-        title: "Attention to Detail",
+        eyebrow: "02 / USE",
+        title: "Let the day shape the plan",
         description:
-            "We believe great design is found in the details. From material selection to spatial planning, every element contributes to a cohesive and refined experience.",
+            "A good layout makes ordinary moments easier. We consider how people arrive, gather, rest, work, store, and move through a space.",
     },
     {
-        eyebrow: "03 / VISION",
-        title: "Timeless Architecture",
+        eyebrow: "03 / MATERIAL",
+        title: "Build a quieter palette",
         description:
-            "Our approach combines contemporary ideas with timeless principles to create spaces that remain relevant, beautiful, and functional for years to come.",
+            "A focused set of materials can bring warmth and coherence. We weigh texture and tone alongside durability, maintenance, and cost.",
     },
 ];
 
 export const STUDIO_PROCESS: StudioStage[] = [
     {
         number: "01",
-        title: "Discovery",
+        title: "Listen",
         description:
-            "We begin by understanding your goals, priorities, and the way you want the space to work.",
+            "We map your goals, routines, priorities, and open questions before settling on a direction.",
     },
     {
         number: "02",
-        title: "Site & Brief",
+        title: "Read the place",
         description:
-            "We shape the brief around the site, its context, practical needs, and project constraints.",
+            "We document the site's dimensions and conditions, including daylight, access, boundaries, and existing structure.",
     },
     {
         number: "03",
-        title: "Concept Design",
+        title: "Explore",
         description:
-            "We explore spatial ideas, proportions, and material directions to establish a clear vision.",
+            "We test a small number of spatial ideas and explain the trade-offs behind each one.",
     },
     {
         number: "04",
-        title: "Design Development",
+        title: "Develop",
         description:
-            "We refine the selected direction into coordinated details, finishes, and buildable decisions.",
+            "The chosen idea becomes a coordinated set of plans, material choices, and details for the agreed scope.",
     },
     {
         number: "05",
-        title: "Build Coordination",
+        title: "Coordinate",
         description:
-            "We coordinate design intent with the people and practical decisions involved in delivery.",
+            "We keep decisions and design information legible as the project moves into its next stage.",
     },
     {
         number: "06",
-        title: "Review & Handover",
+        title: "Review",
         description:
-            "We review the finished work with you and bring the project to a considered close.",
+            "We check the work against the brief, resolve remaining questions, and document the agreed close-out.",
     },
 ];
 
-export const REFERENCE_DESIGN_PROCESS: StudioStage[] = [
+export const STUDIO_METHOD: StudioPrinciple[] = [
     {
-        number: "01",
-        title: "Everyday Needs",
+        eyebrow: "01 / CLIMATE",
+        title: "Follow the daylight",
         description:
-            "Start by understanding how people use their spaces, including daily routines, work, movement, and practical requirements.",
+            "Track where direct sun falls and use openings, shade, and room placement to make light more comfortable through the day.",
     },
     {
-        number: "02",
-        title: "Reading the Space",
+        eyebrow: "02 / MOVEMENT",
+        title: "Keep routes intuitive",
         description:
-            "Review the site's proportions, light, ventilation, circulation, constraints, and opportunities before shaping a response.",
+            "Give entrances, shared rooms, and quieter corners a natural order so moving through the space feels effortless.",
     },
     {
-        number: "03",
-        title: "Cost Clarity",
+        eyebrow: "03 / COMFORT",
+        title: "Design for the senses",
         description:
-            "Set priorities and discuss costs early, using the budget to guide realistic design decisions rather than as an afterthought.",
-    },
-    {
-        number: "04",
-        title: "Functional Design",
-        description:
-            "Balance visual choices with storage, usability, maintenance, and the long-term life of the finished space.",
-    },
-    {
-        number: "05",
-        title: "Materials & Details",
-        description:
-            "Select materials and finishes for their intended use, durability, comfort, and relationship to the overall design.",
-    },
-    {
-        number: "06",
-        title: "On-Site Coordination",
-        description:
-            "Stay connected to execution so the built work remains aligned with drawings, decisions, and the agreed quality.",
-    },
-    {
-        number: "07",
-        title: "Open Collaboration",
-        description:
-            "Keep communication active and help clients make informed decisions as the project develops.",
-    },
-    {
-        number: "08",
-        title: "Useful Outcomes",
-        description:
-            "Measure success by how well the completed space supports everyday life, not only by its first impression.",
-    },
-];
-
-export const REFERENCE_PRINCIPLES: StudioPrinciple[] = [
-    {
-        eyebrow: "01 / PLANNING",
-        title: "Practical Planning",
-        description:
-            "Shape a clear brief and realistic layout that responds to immediate needs as well as future use.",
-    },
-    {
-        eyebrow: "02 / TRANSPARENCY",
-        title: "Budget Clarity",
-        description:
-            "Make cost expectations visible early and keep them connected to design choices as the work progresses.",
-    },
-    {
-        eyebrow: "03 / DESIGN",
-        title: "Design Sensibility",
-        description:
-            "Bring aesthetic judgement together with an understanding of how people actually occupy a space.",
+            "Bring together touch, acoustics, temperature, and visual calm rather than relying on appearance alone.",
     },
     {
         eyebrow: "04 / DELIVERY",
-        title: "Hands-on Execution",
+        title: "Make decisions legible",
         description:
-            "Stay involved through delivery to support consistency between the design intent and the built result.",
+            "Use clear drawings and timely conversations to help everyone understand what has been decided and what remains open.",
     },
 ];
 
-export const REFERENCE_STUDIO_HIGHLIGHTS = [
-    { value: "2025", label: "Year established" },
-    { value: "200+", label: "Projects" },
-    { value: "98%", label: "Client satisfaction" },
-    { value: "Zero carbon", label: "Projects noted" },
-    { value: "25+", label: "Awards" },
-    { value: "Decades", label: "Combined team experience" },
-];
-
-export const REFERENCE_CLIENT_THEMES = [
-    {
-        title: "Functional, considered outcomes",
-        description:
-            "The published feedback emphasizes designs that feel attractive while still fitting clients' practical needs and ways of living.",
-    },
-    {
-        title: "Creative, communicative collaboration",
-        description:
-            "Several reviews highlight helpful ideas, responsive communication, and a smooth experience through project decisions.",
-    },
-    {
-        title: "Care from planning to delivery",
-        description:
-            "Client comments also mention attention to detail, dependable execution, and support through completion.",
-    },
-];
-
-export const REFERENCE_TEAM_ROLES = [
+export const STUDIO_COLLABORATION_ROLES: StudioCollaborationRole[] = [
     {
         number: "01",
-        title: "Design Direction",
+        title: "Design direction",
         description:
-            "Guides architectural and interior concepts, planning, material choices, and the balance between use, appearance, and budget.",
+            "Shapes the brief into an architectural or interior concept that can be discussed, tested, and refined.",
         responsibilities: [
-            "Set architectural and interior design direction",
-            "Coordinate plans, elevations, and interior layouts",
-            "Guide material strategy and design decisions",
-            "Balance function, aesthetics, and budget",
-            "Review key stages from concept through site coordination",
+            "Clarify the goals and boundaries of the brief",
+            "Explore layouts, massing, and material direction",
+            "Explain design options and their practical effects",
         ],
         approach:
-            "Prioritize usability, longevity, and buildability over short-lived trends.",
-        focus:
-            "Clear communication, considered planning, and coherent design decisions.",
+            "Make each proposal understandable before asking for a decision.",
+        focus: "A distinct idea grounded in the brief and the place.",
     },
     {
         number: "02",
-        title: "Project Coordination",
+        title: "Project coordination",
         description:
-            "Connects client conversations, documentation, design decisions, and the handoff into project execution.",
+            "Keeps communication, documentation, and next steps aligned with the agreed project scope.",
         responsibilities: [
-            "Support the process through client interaction",
-            "Maintain project documentation and coordination",
-            "Connect design work with execution stages",
-            "Provide clear communication and follow-up",
-            "Maintain continuity across project phases",
+            "Record decisions and outstanding questions",
+            "Coordinate drawings and information between contributors",
+            "Keep the work sequence visible to the client",
         ],
         approach:
-            "Connect design concepts to practical implementation through organized coordination.",
-        focus:
-            "Consistent updates and continuity throughout the design journey.",
+            "Use clear updates to reduce uncertainty as work develops.",
+        focus: "Continuity between conversations and project information.",
     },
     {
         number: "03",
-        title: "Financial Management",
+        title: "Site collaborators",
         description:
-            "Supports budget planning, billing schedules, expense tracking, and clear cost communication.",
+            "Craftspeople and technical partners bring specialist knowledge to the parts of a project they undertake.",
         responsibilities: [
-            "Coordinate project budgets and billing schedules",
-            "Track expenses and maintain cost visibility",
-            "Support transparent financial decisions",
-            "Keep cost control connected to project priorities",
-            "Help reduce budget uncertainty",
+            "Share trade-specific input when it is needed",
+            "Review site conditions against project information",
+            "Raise practical questions before work proceeds",
         ],
         approach:
-            "Treat financial clarity as part of good project planning and delivery.",
-        focus:
-            "Transparent costs and practical resource decisions.",
-    },
-    {
-        number: "04",
-        title: "Site Supervision",
-        description:
-            "Coordinates measurements, vendors, workmanship, and the translation of drawings into built work.",
-        responsibilities: [
-            "Check that drawings are accurately followed on site",
-            "Monitor site progress and measurements",
-            "Coordinate with vendors and craftspeople",
-            "Support quality checks and resolve site issues",
-            "Keep construction progress aligned with design intent",
-        ],
-        approach:
-            "Stay involved on site so design decisions carry through into the built space.",
-        focus:
-            "Quality, accurate execution, and consistent design intent.",
+            "Respect the experience of the people who make and maintain a space.",
+        focus: "Thoughtful collaboration within each project's scope.",
     },
 ];

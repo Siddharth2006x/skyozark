@@ -3,16 +3,10 @@ import Link from "next/link";
 import {
   ArrowUpRight,
   Building2,
-  ClipboardCheck,
   Compass,
   Hammer,
-  Layers,
-  Leaf,
-  Map,
-  MessageCircle,
   Ruler,
   Sofa,
-  Wallet,
 } from "lucide-react";
 
 import { StudioPageFrame } from "@/components/StudioPageFrame";
@@ -33,12 +27,6 @@ const SERVICE_ICONS = {
   building: Building2,
   hammer: Hammer,
   ruler: Ruler,
-  wallet: Wallet,
-  layers: Layers,
-  clipboard: ClipboardCheck,
-  message: MessageCircle,
-  leaf: Leaf,
-  map: Map,
 } as const;
 
 export default function ServicesPage() {
@@ -67,7 +55,7 @@ export default function ServicesPage() {
               <article className="ios-glass ios-card-hover relative flex min-h-[360px] flex-col justify-end overflow-hidden rounded-[28px] p-5 sm:min-h-[420px]">
                 <Image
                   src={assetPath(service.image)}
-                  alt={`${service.title} by SkyOzark`}
+                  alt={`Photorealistic AI concept visualization for ${service.title}`}
                   fill
                   loading={index === 0 ? "eager" : "lazy"}
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
@@ -88,7 +76,7 @@ export default function ServicesPage() {
                     {service.description}
                   </p>
                   <span className="mt-5 inline-flex items-center gap-2 text-xs font-medium text-ivory">
-                    Discover service
+                    Explore service
                     <ArrowUpRight
                       className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                       aria-hidden="true"

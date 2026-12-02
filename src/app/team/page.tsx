@@ -3,46 +3,29 @@ import { ArrowRight, Check } from "lucide-react";
 
 import { StudioPageFrame } from "@/components/StudioPageFrame";
 import { createPageMetadata } from "@/lib/seo";
-import { REFERENCE_TEAM_ROLES } from "@/lib/studio-data";
+import { STUDIO_COLLABORATION_ROLES } from "@/lib/studio-data";
 
 export const metadata = createPageMetadata({
   title: "Team",
   description:
-    "Explore the connected design, coordination, finance, and site roles behind a considered architecture project.",
+    "Learn how design, project coordination, and specialist collaborators can contribute to a SkyOzark project.",
   path: "/team",
 });
 
 export default function TeamPage() {
   return (
     <StudioPageFrame
-      eyebrow="Team & Collaboration"
+      eyebrow="Working Together"
       title={
         <>
-          Different strengths,{" "}
-          <span className="italic text-bronze">one shared direction.</span>
+          A clear brief,{" "}
+          <span className="italic text-bronze">shared with care.</span>
         </>
       }
-      description="Architecture projects benefit when design thinking, planning, financial clarity, and site coordination work together."
+      description="The people involved depend on each project's needs. These descriptions explain the functions that may contribute, rather than naming a fixed staff roster."
     >
-      <div className="ios-glass-strong rounded-[26px] p-5 sm:p-6">
-        <p className="text-sm leading-relaxed text-stone">
-          The role descriptions below summarize the responsibilities presented
-          on the supplied Zara Architects reference site. They are not a named
-          SkyOzark staff roster; individual team names have not been attributed
-          to SkyOzark.
-        </p>
-        <a
-          href="https://zaraarchitects.com/our-team"
-          target="_blank"
-          rel="noreferrer"
-          className="mt-3 inline-flex text-xs text-ivory underline decoration-white/25 underline-offset-4 transition-colors hover:text-bronze"
-        >
-          View source team page
-        </a>
-      </div>
-
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
-        {REFERENCE_TEAM_ROLES.map((role, index) => (
+        {STUDIO_COLLABORATION_ROLES.map((role, index) => (
           <article
             key={role.number}
             className="ios-glass ios-card-hover rounded-[28px] p-6 sm:p-8"
@@ -100,10 +83,15 @@ export default function TeamPage() {
       <div className="ios-glass-strong mt-8 flex flex-col gap-5 rounded-[26px] p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
         <div>
           <p className="text-[9px] font-semibold uppercase tracking-[0.26em] text-bronze">
-            Work together
+            Project contributors
           </p>
           <p className="mt-2 font-serif text-2xl">
-            Bring the right perspectives into your project.
+            The right mix depends on the work.
+          </p>
+          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-stone">
+            Names and responsibilities are confirmed with each project brief.
+            Individual profiles will be added only when they are ready to be
+            shared.
           </p>
         </div>
         <Link
